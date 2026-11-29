@@ -1251,7 +1251,7 @@
     "authors": [
       "Tong-Xing Zheng",
       "Z. Yetneberk",
-      "Wenjie Wang",
+      "Wen-Jie Wang",
       "Chong-Wen Huang",
       "Zhi Lin",
       "Hai-Yang Ding",
@@ -1271,7 +1271,7 @@
     "last_updated": null,
     "normalized_title": "joint trajectory and ris noma optimization for multi user uav secure communications",
     "openalex_id": null,
-    "pdf_url": "https://doi.org/10.1109/tcomm.2026.3706477",
+    "pdf_url": "",
     "primary_reason": "direct citation to baseline",
     "publication_date": null,
     "reasons": [
@@ -1310,7 +1310,7 @@
       "Xuan-Li Wu"
     ],
     "canonical_id": "doi:10.1109/tgcn.2025.3581390",
-    "citations_count": 1,
+    "citations_count": 2,
     "discovered_date": null,
     "doi": "10.1109/tgcn.2025.3581390",
     "external_ids": {
@@ -1537,7 +1537,7 @@
     "last_updated": null,
     "normalized_title": "reliability security efficiency trade offs in multi uav assisted mec for urllc",
     "openalex_id": null,
-    "pdf_url": "https://doi.org/10.1109/tmc.2026.3732290",
+    "pdf_url": "",
     "primary_reason": "direct citation to baseline",
     "publication_date": "2026-12-01",
     "reasons": [
@@ -1628,7 +1628,7 @@
     "authors": [
       "Tingting Li",
       "Yan-Jun Li",
-      "Yuzhe Chen",
+      "Yu-Zhe Chen",
       "Chung-Shue Chen",
       "Jianji Shao"
     ],
@@ -1698,7 +1698,7 @@
     "last_updated": null,
     "normalized_title": "a framework on order reduction optimization for array assisted communication networks",
     "openalex_id": null,
-    "pdf_url": "https://doi.org/10.1109/tnse.2026.3708972",
+    "pdf_url": "",
     "primary_reason": "direct citation to baseline",
     "publication_date": null,
     "reasons": [
@@ -1733,11 +1733,11 @@
     "abstract": "In response to the problems in uncrewed aerial vehicle (UAV) communications such as limited antenna number, exposure of the line-of-sight (LoS) for eavesdroppers, and limited onboard energy, this paper proposes a secure UAV communication scheme based on movable antennas (MAs). This scheme jointly designs the user scheduling factors, the UAV beamforming, the small-scale adjustment of MA positions, and the large-scale planning of UAV trajectories to maximize the system’s minimum secrecy rate under uncertain eavesdropper regions. To solve the non-convex optimization problem, a block coordinate descent (BCD) algorithm is used to decompose the original problem into four subproblems for iterative solving, followed by an analysis of the algorithm’s convergence and computational complexity. Simulation results reveal that the UAV follows the strategy of “maximum-speed-flight-and-then-low-speed-hovering” to serve each user in sequence. In this way, it can quickly pass through the uncertain region of the eavesdroppers and minimize the distance to the served user during the flight period. The proposed scheme leverages millimeter-level MA position reconstruction and wide-range UAV trajectory design. When the system’s minimum secrecy rate is maintained at 3.5 bps/Hz, the proposed scheme can securely support approximately 20% more users than the fixed-position antenna (FPA) scheme, while achieving more than 40% reductions in both transmit power and antenna count.",
     "arxiv_id": null,
     "authors": [
-      "Liangsen Zhai",
+      "Liang-Sen Zhai",
       "Xia-Pu Luo"
     ],
     "canonical_id": "doi:10.1109/twc.2026.3651300",
-    "citations_count": 4,
+    "citations_count": 6,
     "discovered_date": null,
     "doi": "10.1109/twc.2026.3651300",
     "external_ids": {
@@ -1793,7 +1793,7 @@
       "Cun-Hua Pan"
     ],
     "canonical_id": "doi:10.1109/twc.2026.3669534",
-    "citations_count": 0,
+    "citations_count": 1,
     "discovered_date": null,
     "doi": "10.1109/twc.2026.3669534",
     "external_ids": {
@@ -1918,7 +1918,7 @@
     "last_updated": null,
     "normalized_title": "uav mounted irs enhanced secondary transmission and primary covert communication for cognitive radio networks",
     "openalex_id": null,
-    "pdf_url": "https://doi.org/10.1109/twc.2026.3721164",
+    "pdf_url": "",
     "primary_reason": "direct citation to baseline",
     "publication_date": null,
     "reasons": [
@@ -4137,6 +4137,59 @@
     "title": "PoseVLN: Learning Geometric State Evolution for Vision-Language Navigation",
     "title_hash": "48b5bde4ed0a69d1b827d6ff7efbeb94f4686400",
     "url": "https://arxiv.org/abs/2611.32218",
+    "venue": "arXiv",
+    "year": 2026
+  },
+  "doi:10.48550/arxiv.2611.34561": {
+    "abstract": "Instruction-following robots need navigation policies that reach high accuracy and remain inexpensive to train and to run on a single graphics processing unit (GPU). The most accurate vision-language navigation policies for continuous environments rely on language models with 4 to 8 billion parameters, long observation histories, and large auxiliary corpora. Two properties of the standard training setup limit smaller policies. Imitation labels cover the states that an expert visits, whereas the running policy reaches states that its own errors produce. In addition, an image-plane waypoint exists only while the route lies inside the camera view. We present \\textbf{\\paper}, a monocular red-green-blue (RGB) policy with 2 billion (2B) parameters that addresses both limitations. \\paper adapts Qwen3-VL-2B with low-rank adapters and processes an eight-frame memory and the current view in one forward pass. The policy predicts the route direction as a bearing in the body frame of the agent, which remains defined for every heading, and a deterministic controller converts this bearing into motion. This design allows training to relabel the states that the policy itself visits. On-policy correction improves success, while bearing decoding outperforms image-plane waypoint scanning across all evaluated start headings with identical weights. On the \\valunseen split, \\paper achieves \\rFinSR\\% success on Room-to-Room in Continuous Environments (\\rtor), averaged over three seeds, and \\rRxFinSR\\% on its Room-Across-Room counterpart (\\rxr). Inference requires \\rDecMs\\,ms and \\rInferGB\\,GiB of memory, while training takes \\rCostTrainTyp\\ GPU-hours on one 12\\,GB consumer GPU.",
+    "arxiv_id": "2611.34561",
+    "authors": [
+      "Reshad Ul Karim",
+      "Syeda Maliha Tabassum",
+      "Md. Khalilur Rhaman",
+      "Md Rashad Al Hasan Rony"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2611.34561",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2611.34561",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2611.34561",
+      "doi": "https://doi.org/10.48550/arxiv.2611.34561",
+      "openalex": "https://openalex.org/W7240046251"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "compact vision language navigation in continuous environmentsvia on policy training and route bearing output",
+    "openalex_id": "https://openalex.org/W7240046251",
+    "pdf_url": "https://arxiv.org/pdf/2611.34561",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-11-25",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "Compact Vision-Language Navigation in Continuous Environmentsvia On-Policy Training and Route-Bearing Output",
+    "title_hash": "7519bb29fb920fa40716f1abdf1492818513973b",
+    "url": "https://arxiv.org/abs/2611.34561",
     "venue": "arXiv",
     "year": 2026
   },
