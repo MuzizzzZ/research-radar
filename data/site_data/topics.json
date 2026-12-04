@@ -17,6 +17,62 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Vision-language navigation (VLN) requires agents to integrate spatial information across time under partial observability. However, accumulated environmental information poses a challenge to the bounded context of vision-language models (VLMs), making it difficult to balance global spatial coverage and fine-grained local geometry. We propose CoReMem, a coverage-aware multi-resolution spatial memory framework that enables effective utilization of long-term spatial information under a fixed representation budget through structured bird's-eye-view (BEV) representations and adaptive spatial organization. CoReMem incrementally fuses cross-view RGB-depth (RGB-D) observations in a unified world coordinate system to construct persistent multi-resolution BEV memory. We introduce a coverage-guided coarse-to-fine spatial allocation mechanism that preserves the structure of explored environments while adaptively refining local geometry within a fixed node budget. In addition, an object-centric semantic memory with ownership-consistent region organization, together with a type-aware spatial interaction encoder, integrates multi-scale geometric structures and cross-view semantic relationships into compact spatial representations that condition a frozen vision-language navigation policy. Experiments on Room-to-Room Continuous Environments (R2R-CE) and Room-Across-Room (RxR-CE) unseen validation splits achieve success rate/path-length-weighted success (SR/SPL) of 63.8%/57.6% and 61.8%/53.5%, respectively.",
+          "arxiv_id": "2612.01187",
+          "authors": [
+            "Han Zhou",
+            "Ruiqi Zeng",
+            "Lucy Jiao",
+            "Zhejia Wen",
+            "Jianya Guo"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.01187",
+          "canonical_id": "doi:10.48550/arxiv.2612.01187",
+          "doi": "10.48550/arxiv.2612.01187",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7242286179",
+          "publication_date": "2026-12-01",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "Existing Vision-Language Navigation (VLN) methods often lack explicit modeling of action-induced geometric state changes. However, learning such transitions from RGB observations is challenging, as estimated geometric states can be unreliable due to occlusions, dynamic objects, and reconstruction errors. To this end, we propose ReGeoVLN, a reliability-guided geometric state learning framework for VLN. ReGeoVLN uses Adaptive Feature Fusion to combine multi-view geometric features from VGGT with semantic features from Qwen2.5-VL, producing geometry-aware representations for navigation. Action-Conditioned Geometric State Learning then predicts subsequent geometric states conditioned on navigation actions, providing explicit supervision for action-dependent spatial changes. Since the geometric targets used for this prediction may contain errors, Reliability-Guided Transition Supervision estimates cross-frame geometric consistency via depth reprojection using predicted depth and camera motion, and adaptively weights the transition loss accordingly. The transition targets and reliability estimation are used only during training, while inference requires only RGB observations and language instructions. Experiments show that ReGeoVLN achieves substantial improvements in navigation performance on the R2R-CE and RxR-CE benchmarks, demonstrating the effectiveness of our design.",
+          "arxiv_id": "2612.01147",
+          "authors": [
+            "Ruiqi Zeng",
+            "Han Zhou",
+            "Lucy Jiao",
+            "Zhejia Wen",
+            "Jianya Guo"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.01147",
+          "canonical_id": "doi:10.48550/arxiv.2612.01147",
+          "doi": "10.48550/arxiv.2612.01147",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7242302961",
+          "publication_date": "2026-12-01",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "ReGeoVLN: Reliability-Guided Geometric State Learning for Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
           "abstract": "Instruction-following robots need navigation policies that reach high accuracy and remain inexpensive to train and to run on a single graphics processing unit (GPU). The most accurate vision-language navigation policies for continuous environments rely on language models with 4 to 8 billion parameters, long observation histories, and large auxiliary corpora. Two properties of the standard training setup limit smaller policies. Imitation labels cover the states that an expert visits, whereas the running policy reaches states that its own errors produce. In addition, an image-plane waypoint exists only while the route lies inside the camera view. We present \\textbf{\\paper}, a monocular red-green-blue (RGB) policy with 2 billion (2B) parameters that addresses both limitations. \\paper adapts Qwen3-VL-2B with low-rank adapters and processes an eight-frame memory and the current view in one forward pass. The policy predicts the route direction as a bearing in the body frame of the agent, which remains defined for every heading, and a deterministic controller converts this bearing into motion. This design allows training to relabel the states that the policy itself visits. On-policy correction improves success, while bearing decoding outperforms image-plane waypoint scanning across all evaluated start headings with identical weights. On the \\valunseen split, \\paper achieves \\rFinSR\\% success on Room-to-Room in Continuous Environments (\\rtor), averaged over three seeds, and \\rRxFinSR\\% on its Room-Across-Room counterpart (\\rxr). Inference requires \\rDecMs\\,ms and \\rInferGB\\,GiB of memory, while training takes \\rCostTrainTyp\\ GPU-hours on one 12\\,GB consumer GPU.",
           "arxiv_id": "2611.34561",
           "authors": [
@@ -1380,8 +1436,8 @@
         "embodied navigation language grounding",
         "vln instruction following"
       ],
-      "today_count": 0,
-      "total_papers": 49
+      "today_count": 2,
+      "total_papers": 51
     }
   ]
 }

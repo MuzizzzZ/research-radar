@@ -4193,6 +4193,118 @@
     "venue": "arXiv",
     "year": 2026
   },
+  "doi:10.48550/arxiv.2612.01147": {
+    "abstract": "Existing Vision-Language Navigation (VLN) methods often lack explicit modeling of action-induced geometric state changes. However, learning such transitions from RGB observations is challenging, as estimated geometric states can be unreliable due to occlusions, dynamic objects, and reconstruction errors. To this end, we propose ReGeoVLN, a reliability-guided geometric state learning framework for VLN. ReGeoVLN uses Adaptive Feature Fusion to combine multi-view geometric features from VGGT with semantic features from Qwen2.5-VL, producing geometry-aware representations for navigation. Action-Conditioned Geometric State Learning then predicts subsequent geometric states conditioned on navigation actions, providing explicit supervision for action-dependent spatial changes. Since the geometric targets used for this prediction may contain errors, Reliability-Guided Transition Supervision estimates cross-frame geometric consistency via depth reprojection using predicted depth and camera motion, and adaptively weights the transition loss accordingly. The transition targets and reliability estimation are used only during training, while inference requires only RGB observations and language instructions. Experiments show that ReGeoVLN achieves substantial improvements in navigation performance on the R2R-CE and RxR-CE benchmarks, demonstrating the effectiveness of our design.",
+    "arxiv_id": "2612.01147",
+    "authors": [
+      "Ruiqi Zeng",
+      "Han Zhou",
+      "Lucy Jiao",
+      "Zhejia Wen",
+      "Jianya Guo",
+      "Tengteng Pan",
+      "Xiao Song"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.01147",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.01147",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.01147",
+      "doi": "https://doi.org/10.48550/arxiv.2612.01147",
+      "openalex": "https://openalex.org/W7242302961"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "regeovln reliability guided geometric state learning for vision language navigation",
+    "openalex_id": "https://openalex.org/W7242302961",
+    "pdf_url": "https://arxiv.org/pdf/2612.01147",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-01",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "ReGeoVLN: Reliability-Guided Geometric State Learning for Vision-Language Navigation",
+    "title_hash": "dfc578ace3c29d55008487e514d988124aae1ea8",
+    "url": "https://arxiv.org/abs/2612.01147",
+    "venue": "arXiv",
+    "year": 2026
+  },
+  "doi:10.48550/arxiv.2612.01187": {
+    "abstract": "Vision-language navigation (VLN) requires agents to integrate spatial information across time under partial observability. However, accumulated environmental information poses a challenge to the bounded context of vision-language models (VLMs), making it difficult to balance global spatial coverage and fine-grained local geometry. We propose CoReMem, a coverage-aware multi-resolution spatial memory framework that enables effective utilization of long-term spatial information under a fixed representation budget through structured bird's-eye-view (BEV) representations and adaptive spatial organization. CoReMem incrementally fuses cross-view RGB-depth (RGB-D) observations in a unified world coordinate system to construct persistent multi-resolution BEV memory. We introduce a coverage-guided coarse-to-fine spatial allocation mechanism that preserves the structure of explored environments while adaptively refining local geometry within a fixed node budget. In addition, an object-centric semantic memory with ownership-consistent region organization, together with a type-aware spatial interaction encoder, integrates multi-scale geometric structures and cross-view semantic relationships into compact spatial representations that condition a frozen vision-language navigation policy. Experiments on Room-to-Room Continuous Environments (R2R-CE) and Room-Across-Room (RxR-CE) unseen validation splits achieve success rate/path-length-weighted success (SR/SPL) of 63.8%/57.6% and 61.8%/53.5%, respectively.",
+    "arxiv_id": "2612.01187",
+    "authors": [
+      "Han Zhou",
+      "Ruiqi Zeng",
+      "Lucy Jiao",
+      "Zhejia Wen",
+      "Jianya Guo",
+      "Tengteng Pan",
+      "Xiao Song"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.01187",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.01187",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.01187",
+      "doi": "https://doi.org/10.48550/arxiv.2612.01187",
+      "openalex": "https://openalex.org/W7242286179"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "coremem coverage aware multi resolution spatial memory for vision language navigation",
+    "openalex_id": "https://openalex.org/W7242286179",
+    "pdf_url": "https://arxiv.org/pdf/2612.01187",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-01",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "CoReMem: Coverage-Aware Multi-Resolution Spatial Memory for Vision-Language Navigation",
+    "title_hash": "cfda03ac6de32e905cd9aa3c4128cae7bc218d19",
+    "url": "https://arxiv.org/abs/2612.01187",
+    "venue": "arXiv",
+    "year": 2026
+  },
   "s2:08ba2877828708ace87d13acded59d47864d6659": {
     "abstract": null,
     "arxiv_id": null,
