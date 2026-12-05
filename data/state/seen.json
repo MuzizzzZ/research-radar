@@ -1609,9 +1609,9 @@
     },
     "first_seen_date": "2026-12-04",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-04"
+      "topic:vln:topic": "2026-12-05"
     },
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
     "relation_types": [
       "topic"
     ],
@@ -1630,9 +1630,30 @@
     },
     "first_seen_date": "2026-12-04",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-04"
+      "topic:vln:topic": "2026-12-05"
     },
-    "last_seen_date": "2026-12-04",
+    "last_seen_date": "2026-12-05",
+    "relation_types": [
+      "topic"
+    ],
+    "scope_keys": [
+      "topic:vln:topic"
+    ],
+    "topic_ids": [
+      "vln"
+    ]
+  },
+  "doi:10.48550/arxiv.2612.04110": {
+    "baseline_ids": [],
+    "canonical_id": "doi:10.48550/arxiv.2612.04110",
+    "first_seen_by_scope": {
+      "topic:vln:topic": "2026-12-05"
+    },
+    "first_seen_date": "2026-12-05",
+    "last_seen_by_scope": {
+      "topic:vln:topic": "2026-12-05"
+    },
+    "last_seen_date": "2026-12-05",
     "relation_types": [
       "topic"
     ],

@@ -17,6 +17,34 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important for continuous flight in open 3D space without predefined route-network constraints. We introduce SpatioSight to provide spatial context aligned with intended motion, connecting task understanding and continuous flight through motion-intent-conditioned geometric prediction. The model extracts short-horizon relative motion intent from vision-language context, predicts the corresponding future 3D geometric features with a lightweight spatial world model, and combines these features with semantic context and the current state to generate fine-grained action sequences. Two-stage training separates geometric transition learning from navigation policy adaptation, allowing the policy to use predicted geometry while preserving the learned motion-to-geometry mapping. On IndoorUAV-VLA, OpenFly, and OpenFlyV2, SpatioSight achieves overall success rates of 49.53%, 46.55%, and 60.00%, exceeding the strongest compared baselines by 7.77%, 15.09%, and 21.73%, respectively.",
+          "arxiv_id": "2612.04110",
+          "authors": [
+            "Zhen Li",
+            "Zhongrui You",
+            "Jin Liu",
+            "Bin Zhao",
+            "Zhigang Wang"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.04110",
+          "canonical_id": "doi:10.48550/arxiv.2612.04110",
+          "doi": "10.48550/arxiv.2612.04110",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7242433330",
+          "publication_date": "2026-12-02",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
           "abstract": "Vision-language navigation (VLN) requires agents to integrate spatial information across time under partial observability. However, accumulated environmental information poses a challenge to the bounded context of vision-language models (VLMs), making it difficult to balance global spatial coverage and fine-grained local geometry. We propose CoReMem, a coverage-aware multi-resolution spatial memory framework that enables effective utilization of long-term spatial information under a fixed representation budget through structured bird's-eye-view (BEV) representations and adaptive spatial organization. CoReMem incrementally fuses cross-view RGB-depth (RGB-D) observations in a unified world coordinate system to construct persistent multi-resolution BEV memory. We introduce a coverage-guided coarse-to-fine spatial allocation mechanism that preserves the structure of explored environments while adaptively refining local geometry within a fixed node budget. In addition, an object-centric semantic memory with ownership-consistent region organization, together with a type-aware spatial interaction encoder, integrates multi-scale geometric structures and cross-view semantic relationships into compact spatial representations that condition a frozen vision-language navigation policy. Experiments on Room-to-Room Continuous Environments (R2R-CE) and Room-Across-Room (RxR-CE) unseen validation splits achieve success rate/path-length-weighted success (SR/SPL) of 63.8%/57.6% and 61.8%/53.5%, respectively.",
           "arxiv_id": "2612.01187",
           "authors": [
@@ -1436,8 +1464,8 @@
         "embodied navigation language grounding",
         "vln instruction following"
       ],
-      "today_count": 2,
-      "total_papers": 51
+      "today_count": 1,
+      "total_papers": 52
     }
   ]
 }
