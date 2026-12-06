@@ -15,36 +15,36 @@
       "topic_id": "vln"
     }
   ],
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "issues": [
     "Semantic Scholar citation fetch failed for baseline secure-uav-ris: Semantic Scholar API rate limit exceeded.",
     "Semantic Scholar citation fetch failed for baseline room-to-room: 404 Client Error: Not Found for url: https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109%2Fcvpr.2018.00387/citations?fields=citingPaper.paperId%2CcitingPaper.title%2CcitingPaper.abstract%2CcitingPaper.authors%2CcitingPaper.venue%2CcitingPaper.year%2CcitingPaper.publicationDate%2CcitingPaper.externalIds%2CcitingPaper.url%2CcitingPaper.openAccessPdf%2CcitingPaper.citationCount%2CcitingPaper.referenceCount&limit=40&offset=0"
   ],
-  "latest_report_date": "2026-12-05",
+  "latest_report_date": "2026-12-06",
   "project_name": "research-radar",
   "recent_papers": [
     {
-      "abstract": "Aerial vision-language navigation requires a UAV to translate high-level task intent into 3D actions as motion continuously changes its pose and observation. Direct-prediction vision-language-action models learn spatial regularities implicitly through action supervision, but do not explicitly model the relation between intended motion and subsequent scene geometry. This spatial understanding is particularly important for continuous flight in open 3D space without predefined route-network constraints. We introduce SpatioSight to provide spatial context aligned with intended motion, connecting task understanding and continuous flight through motion-intent-conditioned geometric prediction. The model extracts short-horizon relative motion intent from vision-language context, predicts the corresponding future 3D geometric features with a lightweight spatial world model, and combines these features with semantic context and the current state to generate fine-grained action sequences. Two-stage training separates geometric transition learning from navigation policy adaptation, allowing the policy to use predicted geometry while preserving the learned motion-to-geometry mapping. On IndoorUAV-VLA, OpenFly, and OpenFlyV2, SpatioSight achieves overall success rates of 49.53%, 46.55%, and 60.00%, exceeding the strongest compared baselines by 7.77%, 15.09%, and 21.73%, respectively.",
-      "arxiv_id": "2612.04110",
+      "abstract": "NavBrain-VLN is a vision-language navigation system for continuous indoor environments. It combines Self-Evolving Learning during training with optional Collaborative Inference at decision time. The training process starts from difficulty-guided supervised learning, uses policy execution to identify and correct errors, and applies route-aware online reinforcement learning to emphasize unresolved physical choices. The system is trained on a multi-source corpus containing 970,209 instruction-conditioned decision samples from HM3D, MP3D, R2R, RxR, and ScaleVLN. At inference, the Navigation Policy acts by default and can request a frozen General-Purpose VLM to verify its cached proposal or provide a bounded correction of at most three high-level pixel-goal decisions. On R2R-CE val-unseen, the panoramic Navigation Policy reaches 79.3% success, and Collaborative Inference reaches 82.5%. On RxR-CE, the corresponding success rates are 83.8% and 87.7%. A separate physical-robot evaluation reports 26 successes in 30 trials (86.7%) for the single-front-view Navigation Policy running offline onboard after simulation-only training. This robot result does not include General-Purpose VLM assistance.",
+      "arxiv_id": "2612.05398",
       "authors": [
-        "Zhen Li",
-        "Zhongrui You",
-        "Jin Liu",
-        "Bin Zhao",
-        "Zhigang Wang"
+        "Yunjie Wang",
+        "Jiahui Yang",
+        "Jinglong Wang",
+        "Jiawei He",
+        "Zhiyang Zhang"
       ],
       "baseline_ids": [],
-      "best_url": "https://arxiv.org/abs/2612.04110",
-      "canonical_id": "doi:10.48550/arxiv.2612.04110",
-      "doi": "10.48550/arxiv.2612.04110",
+      "best_url": "https://arxiv.org/abs/2612.05398",
+      "canonical_id": "doi:10.48550/arxiv.2612.05398",
+      "doi": "10.48550/arxiv.2612.05398",
       "label": "candidate",
-      "openalex_id": "https://openalex.org/W7242433330",
-      "publication_date": "2026-12-02",
+      "openalex_id": "https://openalex.org/W7242542533",
+      "publication_date": "2026-12-03",
       "reason": "title hit x1, abstract hit x1",
       "relation_type": null,
       "score": 4.5,
       "semanticscholar_id": null,
-      "title": "SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation",
+      "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
       "topic_ids": [
         "vln"
       ],
@@ -65,7 +65,7 @@
       "id": "vln",
       "name": "Vision-Language Navigation",
       "today_count": 1,
-      "total_papers": 52
+      "total_papers": 53
     }
   ]
 }
