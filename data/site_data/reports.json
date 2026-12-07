@@ -1,6 +1,11 @@
 {
   "reports": [
     {
+      "date": "2026-12-07",
+      "path": "reports/daily/2026-12-07.md",
+      "preview": "## Summary"
+    },
+    {
       "date": "2026-12-06",
       "path": "reports/daily/2026-12-06.md",
       "preview": "## Summary"

@@ -4413,7 +4413,6 @@
       "openalex"
     ],
     "source_tags": [
-      "topic:vln:query:embodied navigation language grounding",
       "topic:vln:query:vln instruction following"
     ],
     "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",

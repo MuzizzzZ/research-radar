@@ -1630,9 +1630,9 @@
     },
     "first_seen_date": "2026-12-04",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-06"
+      "topic:vln:topic": "2026-12-07"
     },
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "relation_types": [
       "topic"
     ],
@@ -1651,9 +1651,9 @@
     },
     "first_seen_date": "2026-12-05",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-06"
+      "topic:vln:topic": "2026-12-07"
     },
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "relation_types": [
       "topic"
     ],
@@ -1672,9 +1672,9 @@
     },
     "first_seen_date": "2026-12-06",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-06"
+      "topic:vln:topic": "2026-12-07"
     },
-    "last_seen_date": "2026-12-06",
+    "last_seen_date": "2026-12-07",
     "relation_types": [
       "topic"
     ],
