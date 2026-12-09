@@ -293,6 +293,27 @@
       "vln"
     ]
   },
+  "arxiv:2612.12230": {
+    "baseline_ids": [
+      "secure-uav-ris"
+    ],
+    "canonical_id": "arxiv:2612.12230",
+    "first_seen_by_scope": {
+      "baseline:secure-uav-ris:related": "2026-12-09"
+    },
+    "first_seen_date": "2026-12-09",
+    "last_seen_by_scope": {
+      "baseline:secure-uav-ris:related": "2026-12-09"
+    },
+    "last_seen_date": "2026-12-09",
+    "relation_types": [
+      "related"
+    ],
+    "scope_keys": [
+      "baseline:secure-uav-ris:related"
+    ],
+    "topic_ids": []
+  },
   "doi:10.1002/adma.202522736": {
     "baseline_ids": [
       "secure-uav-ris"
@@ -1672,9 +1693,30 @@
     },
     "first_seen_date": "2026-12-06",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-08"
+      "topic:vln:topic": "2026-12-09"
     },
-    "last_seen_date": "2026-12-08",
+    "last_seen_date": "2026-12-09",
+    "relation_types": [
+      "topic"
+    ],
+    "scope_keys": [
+      "topic:vln:topic"
+    ],
+    "topic_ids": [
+      "vln"
+    ]
+  },
+  "doi:10.48550/arxiv.2612.09613": {
+    "baseline_ids": [],
+    "canonical_id": "doi:10.48550/arxiv.2612.09613",
+    "first_seen_by_scope": {
+      "topic:vln:topic": "2026-12-09"
+    },
+    "first_seen_date": "2026-12-09",
+    "last_seen_by_scope": {
+      "topic:vln:topic": "2026-12-09"
+    },
+    "last_seen_date": "2026-12-09",
     "relation_types": [
       "topic"
     ],

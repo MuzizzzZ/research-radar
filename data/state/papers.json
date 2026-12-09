@@ -753,6 +753,59 @@
     "venue": "arXiv (Cornell University)",
     "year": 2026
   },
+  "arxiv:2612.12230": {
+    "abstract": "Programmable metasurfaces have changed the way in which wireless engineers view the radio channel. Within a few years, reconfigurable intelligent surfaces (RISs) turned the propagation environment from an uncontrollable impairment into a resource that can be optimized. The same metasurface hardware is now moving from the walls of the environment into the transceiver itself. The reconfigurable holographic surface (RHS) is the clearest example of this shift: a thin, low-cost antenna{, typically} with embedded feeds, elements that control how much of a guided reference wave leaks into free space, and beamforming achieved by recording an interference pattern in the same manner as an optical hologram. This paper is a survey and tutorial on the path from RIS to RHS. We first review the physical and historical roots of the field, from Gabor's holography and reflectarrays to coding metasurfaces. We then summarize what the RIS literature has established about signal and path-loss modeling, deployment and mounting, beamforming, channel estimation, prototypes and applications, and outline {how these results led to generalizations of the early concepts}. Next, we organize the many surface forms that emerged from RIS into a unified taxonomy: simultaneously transmitting and reflecting surfaces and intelligent omni-surfaces, active RIS, beyond-diagonal RIS, stacked intelligent metasurfaces, dynamic metasurface antennas, conformal and shape-adaptive surfaces, as well as fluid, movable and pinching antennas.",
+    "arxiv_id": "2612.12230",
+    "authors": [
+      "Jalal Jalali",
+      "Mostafa Darabi",
+      "Rodrigo Caiado de Lamare",
+      "Marco Di Renzo"
+    ],
+    "canonical_id": "arxiv:2612.12230",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": null,
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.12230",
+      "openalex": "https://openalex.org/W7248879030"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "from reconfigurable intelligent surfaces to reconfigurable holographic surfaces a comprehensive survey for future wireless networks",
+    "openalex_id": "https://openalex.org/W7248879030",
+    "pdf_url": "https://arxiv.org/pdf/2612.12230",
+    "primary_reason": "shared author, related to baseline topic cluster",
+    "publication_date": "2026-12-08",
+    "reasons": [
+      "shared author, related to baseline topic cluster"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "shared author, related to baseline topic cluster",
+        "relation_type": "related",
+        "scope_id": "secure-uav-ris",
+        "scope_type": "baseline",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:uav-ris:query:uav reconfigurable intelligent surface",
+      "topic:uav-ris:query:aerial intelligent reflecting surface"
+    ],
+    "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
+    "title_hash": "b512f85644515511345f1d234f614d94a8893782",
+    "url": "https://arxiv.org/abs/2612.12230",
+    "venue": "arXiv",
+    "year": 2026
+  },
   "doi:10.1002/adma.202522736": {
     "abstract": "Mechanically reconfigurable metasurfaces have been designed to achieve continuous modulation of electromagnetic responses through the integration of deformable elements with structurally simple architectures. Although current implementations with independently addressable deformable units enable multifunctionality, their constrained phase modulation range imposes fundamental limitations on achieving fully reprogrammable metasurfaces. Here, we report for the first time a 1-bit phase-coding concept of a deformable unit based on the controllable interference of two three-dimensional (3D) bistable antennas, while maintaining superior broadband performance. By employing a hollow hyper-elastic substrate, we create a reliable platform for 3D buckling and shape switching of antennas, where out-of-plane loadings applied to each unit allow programming of the desired phase patterns. A reprogrammable metasurface prototype is meticulously designed and fabricated, demonstrating reliable, repeatable, and arbitrary functionality-switching capabilities. This concept establishes a robust foundation for mechanically reprogrammable metasurfaces and opens broader possibilities for applications in adaptive imaging, mechanical sensing, cloaking, information processing, and beyond.",
     "arxiv_id": null,
@@ -4418,6 +4471,62 @@
     "title": "NavBrain-VLN: A Self-Evolving and Collaborative System for Vision-Language Navigation",
     "title_hash": "5655cb3c6bb28b0ac04588421e72469216af91e1",
     "url": "https://arxiv.org/abs/2612.05398",
+    "venue": "arXiv",
+    "year": 2026
+  },
+  "doi:10.48550/arxiv.2612.09613": {
+    "abstract": "Aerial Vision-Language Navigation (AVLN) requires unmanned aerial vehicles (UAVs) to understand natural-language instructions and interact with their environments to complete navigation tasks. Existing methods often rely on navigation models or execution workflows tailored to specific benchmarks, which can require additional training or redesign to support different AVLN tasks. To bridge this gap, we propose AeroPilot, a unified agent framework that supports diverse AVLN tasks through reusable skills and a shared execution mechanism. AeroPilot organizes knowledge, perception, physical operations, and progress control into a shared skill library. A multimodal large language model (MLLM) selects and combines tools according to the instruction and interaction context, while a common runtime executes tool calls and returns feedback. To support long-horizon navigation, AeroPilot links observations, measured motion, tool calls, and their results in chronological order, and constructs the decision context through history compression, recent-interaction retention, and visual evidence selection. Experiments on UAV-Flow, AerialVLN-S, and TravelUAV show that, using only front-facing observations, AeroPilot improves success rates by 12.09-13.19 and 3.41-5.72 percentage points on the first two benchmarks, respectively. On TravelUAV, AeroPilot achieves an overall success rate only 0.29 percentage points below the reported result of the trained baseline model. Ablation studies further demonstrate the contributions of interaction history organization and reusable skills. The code will be released at https://lz6years.github.io/AeroPilot-Docs/.",
+    "arxiv_id": "2612.09613",
+    "authors": [
+      "Shizhou Zhang",
+      "Zequan Wang",
+      "Yinghui Xing",
+      "Yang Jin",
+      "Le Liu",
+      "Di Xu",
+      "Peng Wang"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.09613",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.09613",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.09613",
+      "doi": "https://doi.org/10.48550/arxiv.2612.09613",
+      "openalex": "https://openalex.org/W7248823124"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "aeropilot unifying aerial vision language navigation through skill composition",
+    "openalex_id": "https://openalex.org/W7248823124",
+    "pdf_url": "https://arxiv.org/pdf/2612.09613",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-06",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
+    "title_hash": "fb2e9a943c65ab0e2e6a9db305922f197e23d4f0",
+    "url": "https://arxiv.org/abs/2612.09613",
     "venue": "arXiv",
     "year": 2026
   },

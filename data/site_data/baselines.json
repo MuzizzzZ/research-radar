@@ -743,10 +743,38 @@
         }
       ],
       "id": "secure-uav-ris",
-      "related": [],
+      "related": [
+        {
+          "abstract": "Programmable metasurfaces have changed the way in which wireless engineers view the radio channel. Within a few years, reconfigurable intelligent surfaces (RISs) turned the propagation environment from an uncontrollable impairment into a resource that can be optimized. The same metasurface hardware is now moving from the walls of the environment into the transceiver itself. The reconfigurable holographic surface (RHS) is the clearest example of this shift: a thin, low-cost antenna{, typically} with embedded feeds, elements that control how much of a guided reference wave leaks into free space, and beamforming achieved by recording an interference pattern in the same manner as an optical hologram. This paper is a survey and tutorial on the path from RIS to RHS. We first review the physical and historical roots of the field, from Gabor's holography and reflectarrays to coding metasurfaces. We then summarize what the RIS literature has established about signal and path-loss modeling, deployment and mounting, beamforming, channel estimation, prototypes and applications, and outline {how these results led to generalizations of the early concepts}. Next, we organize the many surface forms that emerged from RIS into a unified taxonomy: simultaneously transmitting and reflecting surfaces and intelligent omni-surfaces, active RIS, beyond-diagonal RIS, stacked intelligent metasurfaces, dynamic metasurface antennas, conformal and shape-adaptive surfaces, as well as fluid, movable and pinching antennas.",
+          "arxiv_id": "2612.12230",
+          "authors": [
+            "Jalal Jalali",
+            "Mostafa Darabi",
+            "Rodrigo Caiado de Lamare",
+            "Marco Di Renzo"
+          ],
+          "baseline_ids": [
+            "secure-uav-ris"
+          ],
+          "best_url": "https://arxiv.org/abs/2612.12230",
+          "canonical_id": "arxiv:2612.12230",
+          "doi": null,
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7248879030",
+          "publication_date": "2026-12-08",
+          "reason": "shared author, related to baseline topic cluster",
+          "relation_type": "related",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
+          "topic_ids": [],
+          "venue": "arXiv",
+          "year": 2026
+        }
+      ],
       "title": "Joint Trajectory and Passive Beamforming Design for Secure UAV-RIS Communication Systems",
       "today_citations": 0,
-      "today_related": 0,
+      "today_related": 1,
       "topic_id": "uav-ris"
     },
     {

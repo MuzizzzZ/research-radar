@@ -241,6 +241,14 @@
       "reason": "direct citation to baseline",
       "relation_type": "citation",
       "score": 7.5
+    },
+    {
+      "canonical_id": "arxiv:2612.12230",
+      "date": "2026-12-09",
+      "label": "candidate",
+      "reason": "shared author, related to baseline topic cluster",
+      "relation_type": "related",
+      "score": 4.5
     }
   ]
 }

@@ -4,7 +4,7 @@
       "id": "secure-uav-ris",
       "title": "Joint Trajectory and Passive Beamforming Design for Secure UAV-RIS Communication Systems",
       "today_citations": 0,
-      "today_related": 0,
+      "today_related": 1,
       "topic_id": "uav-ris"
     },
     {
@@ -15,16 +15,72 @@
       "topic_id": "vln"
     }
   ],
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "issues": [
     "Semantic Scholar citation fetch failed for baseline secure-uav-ris: Semantic Scholar API rate limit exceeded.",
     "Semantic Scholar citation fetch failed for baseline room-to-room: Semantic Scholar API rate limit exceeded."
   ],
-  "latest_report_date": "2026-12-08",
+  "latest_report_date": "2026-12-09",
   "project_name": "research-radar",
-  "recent_papers": [],
-  "today_new_global": 0,
-  "today_new_total": 0,
+  "recent_papers": [
+    {
+      "abstract": "Aerial Vision-Language Navigation (AVLN) requires unmanned aerial vehicles (UAVs) to understand natural-language instructions and interact with their environments to complete navigation tasks. Existing methods often rely on navigation models or execution workflows tailored to specific benchmarks, which can require additional training or redesign to support different AVLN tasks. To bridge this gap, we propose AeroPilot, a unified agent framework that supports diverse AVLN tasks through reusable skills and a shared execution mechanism. AeroPilot organizes knowledge, perception, physical operations, and progress control into a shared skill library. A multimodal large language model (MLLM) selects and combines tools according to the instruction and interaction context, while a common runtime executes tool calls and returns feedback. To support long-horizon navigation, AeroPilot links observations, measured motion, tool calls, and their results in chronological order, and constructs the decision context through history compression, recent-interaction retention, and visual evidence selection. Experiments on UAV-Flow, AerialVLN-S, and TravelUAV show that, using only front-facing observations, AeroPilot improves success rates by 12.09-13.19 and 3.41-5.72 percentage points on the first two benchmarks, respectively. On TravelUAV, AeroPilot achieves an overall success rate only 0.29 percentage points below the reported result of the trained baseline model. Ablation studies further demonstrate the contributions of interaction history organization and reusable skills. The code will be released at https://lz6years.github.io/AeroPilot-Docs/.",
+      "arxiv_id": "2612.09613",
+      "authors": [
+        "Shizhou Zhang",
+        "Zequan Wang",
+        "Yinghui Xing",
+        "Yang Jin",
+        "Le Liu"
+      ],
+      "baseline_ids": [],
+      "best_url": "https://arxiv.org/abs/2612.09613",
+      "canonical_id": "doi:10.48550/arxiv.2612.09613",
+      "doi": "10.48550/arxiv.2612.09613",
+      "label": "candidate",
+      "openalex_id": "https://openalex.org/W7248823124",
+      "publication_date": "2026-12-06",
+      "reason": "title hit x1, abstract hit x1",
+      "relation_type": null,
+      "score": 4.5,
+      "semanticscholar_id": null,
+      "title": "AeroPilot: Unifying Aerial Vision-Language Navigation through Skill Composition",
+      "topic_ids": [
+        "vln"
+      ],
+      "venue": "arXiv",
+      "year": 2026
+    },
+    {
+      "abstract": "Programmable metasurfaces have changed the way in which wireless engineers view the radio channel. Within a few years, reconfigurable intelligent surfaces (RISs) turned the propagation environment from an uncontrollable impairment into a resource that can be optimized. The same metasurface hardware is now moving from the walls of the environment into the transceiver itself. The reconfigurable holographic surface (RHS) is the clearest example of this shift: a thin, low-cost antenna{, typically} with embedded feeds, elements that control how much of a guided reference wave leaks into free space, and beamforming achieved by recording an interference pattern in the same manner as an optical hologram. This paper is a survey and tutorial on the path from RIS to RHS. We first review the physical and historical roots of the field, from Gabor's holography and reflectarrays to coding metasurfaces. We then summarize what the RIS literature has established about signal and path-loss modeling, deployment and mounting, beamforming, channel estimation, prototypes and applications, and outline {how these results led to generalizations of the early concepts}. Next, we organize the many surface forms that emerged from RIS into a unified taxonomy: simultaneously transmitting and reflecting surfaces and intelligent omni-surfaces, active RIS, beyond-diagonal RIS, stacked intelligent metasurfaces, dynamic metasurface antennas, conformal and shape-adaptive surfaces, as well as fluid, movable and pinching antennas.",
+      "arxiv_id": "2612.12230",
+      "authors": [
+        "Jalal Jalali",
+        "Mostafa Darabi",
+        "Rodrigo Caiado de Lamare",
+        "Marco Di Renzo"
+      ],
+      "baseline_ids": [
+        "secure-uav-ris"
+      ],
+      "best_url": "https://arxiv.org/abs/2612.12230",
+      "canonical_id": "arxiv:2612.12230",
+      "doi": null,
+      "label": "candidate",
+      "openalex_id": "https://openalex.org/W7248879030",
+      "publication_date": "2026-12-08",
+      "reason": "shared author, related to baseline topic cluster",
+      "relation_type": null,
+      "score": 4.5,
+      "semanticscholar_id": null,
+      "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
+      "topic_ids": [],
+      "venue": "arXiv",
+      "year": 2026
+    }
+  ],
+  "today_new_global": 2,
+  "today_new_total": 2,
   "topics": [
     {
       "id": "uav-ris",
@@ -35,8 +91,8 @@
     {
       "id": "vln",
       "name": "Vision-Language Navigation",
-      "today_count": 0,
-      "total_papers": 53
+      "today_count": 1,
+      "total_papers": 54
     }
   ]
 }
