@@ -4530,6 +4530,115 @@
     "venue": "arXiv",
     "year": 2026
   },
+  "doi:10.48550/arxiv.2612.12230": {
+    "abstract": "Programmable metasurfaces have changed the way in which wireless engineers view the radio channel. Within a few years, reconfigurable intelligent surfaces (RISs) turned the propagation environment from an uncontrollable impairment into a resource that can be optimized. The same metasurface hardware is now moving from the walls of the environment into the transceiver itself. The reconfigurable holographic surface (RHS) is the clearest example of this shift: a thin, low-cost antenna{, typically} with embedded feeds, elements that control how much of a guided reference wave leaks into free space, and beamforming achieved by recording an interference pattern in the same manner as an optical hologram. This paper is a survey and tutorial on the path from RIS to RHS. We first review the physical and historical roots of the field, from Gabor's holography and reflectarrays to coding metasurfaces. We then summarize what the RIS literature has established about signal and path-loss modeling, deployment and mounting, beamforming, channel estimation, prototypes and applications, and outline {how these results led to generalizations of the early concepts}. Next, we organize the many surface forms that emerged from RIS into a unified taxonomy: simultaneously transmitting and reflecting surfaces and intelligent omni-surfaces, active RIS, beyond-diagonal RIS, stacked intelligent metasurfaces, dynamic metasurface antennas, conformal and shape-adaptive surfaces, as well as fluid, movable and pinching antennas.",
+    "arxiv_id": "2612.12230",
+    "authors": [
+      "Jalal Jalali",
+      "Mostafa Darabi",
+      "Rodrigo Caiado de Lamare",
+      "Marco Di Renzo"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.12230",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.12230",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.12230",
+      "doi": "https://doi.org/10.48550/arxiv.2612.12230",
+      "openalex": "https://openalex.org/W7248879030"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "from reconfigurable intelligent surfaces to reconfigurable holographic surfaces a comprehensive survey for future wireless networks",
+    "openalex_id": "https://openalex.org/W7248879030",
+    "pdf_url": "https://arxiv.org/pdf/2612.12230",
+    "primary_reason": "shared author, related to baseline topic cluster",
+    "publication_date": "2026-12-08",
+    "reasons": [
+      "shared author, related to baseline topic cluster"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "shared author, related to baseline topic cluster",
+        "relation_type": "related",
+        "scope_id": "secure-uav-ris",
+        "scope_type": "baseline",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:uav-ris:query:uav reconfigurable intelligent surface"
+    ],
+    "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
+    "title_hash": "b512f85644515511345f1d234f614d94a8893782",
+    "url": "https://arxiv.org/abs/2612.12230",
+    "venue": "arXiv",
+    "year": 2026
+  },
+  "doi:10.48550/arxiv.2612.12981": {
+    "abstract": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions.",
+    "arxiv_id": "2612.12981",
+    "authors": [
+      "Yucong Wang",
+      "Zichen Yan",
+      "Yichao Gao",
+      "Rui Huang",
+      "Shen'ao Wang",
+      "Lidong Li",
+      "Lin Zhao"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.12981",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.12981",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.12981",
+      "doi": "https://doi.org/10.48550/arxiv.2612.12981",
+      "openalex": "https://openalex.org/W7249714268"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "aerowam progress aware world action model for long horizon aerial vision language navigation",
+    "openalex_id": "https://openalex.org/W7249714268",
+    "pdf_url": "https://arxiv.org/pdf/2612.12981",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-08",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+    "title_hash": "b98359c5db9bfb21d9763e414b857dd9d1fbc5ee",
+    "url": "https://arxiv.org/abs/2612.12981",
+    "venue": "arXiv",
+    "year": 2026
+  },
   "s2:08ba2877828708ace87d13acded59d47864d6659": {
     "abstract": null,
     "arxiv_id": null,

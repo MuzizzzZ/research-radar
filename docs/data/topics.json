@@ -17,6 +17,34 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions.",
+          "arxiv_id": "2612.12981",
+          "authors": [
+            "Yucong Wang",
+            "Zichen Yan",
+            "Yichao Gao",
+            "Rui Huang",
+            "Shen'ao Wang"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.12981",
+          "canonical_id": "doi:10.48550/arxiv.2612.12981",
+          "doi": "10.48550/arxiv.2612.12981",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7249714268",
+          "publication_date": "2026-12-08",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
           "abstract": "Aerial Vision-Language Navigation (AVLN) requires unmanned aerial vehicles (UAVs) to understand natural-language instructions and interact with their environments to complete navigation tasks. Existing methods often rely on navigation models or execution workflows tailored to specific benchmarks, which can require additional training or redesign to support different AVLN tasks. To bridge this gap, we propose AeroPilot, a unified agent framework that supports diverse AVLN tasks through reusable skills and a shared execution mechanism. AeroPilot organizes knowledge, perception, physical operations, and progress control into a shared skill library. A multimodal large language model (MLLM) selects and combines tools according to the instruction and interaction context, while a common runtime executes tool calls and returns feedback. To support long-horizon navigation, AeroPilot links observations, measured motion, tool calls, and their results in chronological order, and constructs the decision context through history compression, recent-interaction retention, and visual evidence selection. Experiments on UAV-Flow, AerialVLN-S, and TravelUAV show that, using only front-facing observations, AeroPilot improves success rates by 12.09-13.19 and 3.41-5.72 percentage points on the first two benchmarks, respectively. On TravelUAV, AeroPilot achieves an overall success rate only 0.29 percentage points below the reported result of the trained baseline model. Ablation studies further demonstrate the contributions of interaction history organization and reusable skills. The code will be released at https://lz6years.github.io/AeroPilot-Docs/.",
           "arxiv_id": "2612.09613",
           "authors": [
@@ -1521,7 +1549,7 @@
         "vln instruction following"
       ],
       "today_count": 1,
-      "total_papers": 54
+      "total_papers": 55
     }
   ]
 }

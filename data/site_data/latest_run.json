@@ -1,15 +1,15 @@
 {
-  "candidates_collected": 73,
-  "deduped_count": 67,
-  "generated_at": "2026-12-09",
+  "candidates_collected": 70,
+  "deduped_count": 64,
+  "generated_at": "2026-12-10",
   "issues": [
     "Semantic Scholar citation fetch failed for baseline secure-uav-ris: Semantic Scholar API rate limit exceeded.",
     "Semantic Scholar citation fetch failed for baseline room-to-room: Semantic Scholar API rate limit exceeded."
   ],
   "new_global_count": 2,
   "new_scope_count": 2,
-  "report_date": "2026-12-09",
+  "report_date": "2026-12-10",
   "selected_count": 3,
-  "window_end": "2026-12-09",
-  "window_start": "2026-12-03"
+  "window_end": "2026-12-10",
+  "window_start": "2026-12-04"
 }

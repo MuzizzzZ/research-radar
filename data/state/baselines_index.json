@@ -249,6 +249,14 @@
       "reason": "shared author, related to baseline topic cluster",
       "relation_type": "related",
       "score": 4.5
+    },
+    {
+      "canonical_id": "doi:10.48550/arxiv.2612.12230",
+      "date": "2026-12-10",
+      "label": "candidate",
+      "reason": "shared author, related to baseline topic cluster",
+      "relation_type": "related",
+      "score": 4.5
     }
   ]
 }
