@@ -4,7 +4,7 @@
       "id": "secure-uav-ris",
       "title": "Joint Trajectory and Passive Beamforming Design for Secure UAV-RIS Communication Systems",
       "today_citations": 0,
-      "today_related": 1,
+      "today_related": 0,
       "topic_id": "uav-ris"
     },
     {
@@ -15,72 +15,16 @@
       "topic_id": "vln"
     }
   ],
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-12",
   "issues": [
     "Semantic Scholar citation fetch failed for baseline secure-uav-ris: Semantic Scholar API rate limit exceeded.",
     "Semantic Scholar citation fetch failed for baseline room-to-room: Semantic Scholar API rate limit exceeded."
   ],
-  "latest_report_date": "2026-12-10",
+  "latest_report_date": "2026-12-12",
   "project_name": "research-radar",
-  "recent_papers": [
-    {
-      "abstract": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions.",
-      "arxiv_id": "2612.12981",
-      "authors": [
-        "Yucong Wang",
-        "Zichen Yan",
-        "Yichao Gao",
-        "Rui Huang",
-        "Shen'ao Wang"
-      ],
-      "baseline_ids": [],
-      "best_url": "https://arxiv.org/abs/2612.12981",
-      "canonical_id": "doi:10.48550/arxiv.2612.12981",
-      "doi": "10.48550/arxiv.2612.12981",
-      "label": "candidate",
-      "openalex_id": "https://openalex.org/W7249714268",
-      "publication_date": "2026-12-08",
-      "reason": "title hit x1, abstract hit x1",
-      "relation_type": null,
-      "score": 4.5,
-      "semanticscholar_id": null,
-      "title": "AeroWAM: Progress-Aware World Action Model for Long-Horizon Aerial Vision-Language Navigation",
-      "topic_ids": [
-        "vln"
-      ],
-      "venue": "arXiv",
-      "year": 2026
-    },
-    {
-      "abstract": "Programmable metasurfaces have changed the way in which wireless engineers view the radio channel. Within a few years, reconfigurable intelligent surfaces (RISs) turned the propagation environment from an uncontrollable impairment into a resource that can be optimized. The same metasurface hardware is now moving from the walls of the environment into the transceiver itself. The reconfigurable holographic surface (RHS) is the clearest example of this shift: a thin, low-cost antenna{, typically} with embedded feeds, elements that control how much of a guided reference wave leaks into free space, and beamforming achieved by recording an interference pattern in the same manner as an optical hologram. This paper is a survey and tutorial on the path from RIS to RHS. We first review the physical and historical roots of the field, from Gabor's holography and reflectarrays to coding metasurfaces. We then summarize what the RIS literature has established about signal and path-loss modeling, deployment and mounting, beamforming, channel estimation, prototypes and applications, and outline {how these results led to generalizations of the early concepts}. Next, we organize the many surface forms that emerged from RIS into a unified taxonomy: simultaneously transmitting and reflecting surfaces and intelligent omni-surfaces, active RIS, beyond-diagonal RIS, stacked intelligent metasurfaces, dynamic metasurface antennas, conformal and shape-adaptive surfaces, as well as fluid, movable and pinching antennas.",
-      "arxiv_id": "2612.12230",
-      "authors": [
-        "Jalal Jalali",
-        "Mostafa Darabi",
-        "Rodrigo Caiado de Lamare",
-        "Marco Di Renzo"
-      ],
-      "baseline_ids": [
-        "secure-uav-ris"
-      ],
-      "best_url": "https://arxiv.org/abs/2612.12230",
-      "canonical_id": "doi:10.48550/arxiv.2612.12230",
-      "doi": "10.48550/arxiv.2612.12230",
-      "label": "candidate",
-      "openalex_id": "https://openalex.org/W7248879030",
-      "publication_date": "2026-12-08",
-      "reason": "shared author, related to baseline topic cluster",
-      "relation_type": null,
-      "score": 4.5,
-      "semanticscholar_id": null,
-      "title": "From Reconfigurable Intelligent Surfaces to Reconfigurable Holographic Surfaces: A Comprehensive Survey for Future Wireless Networks",
-      "topic_ids": [],
-      "venue": "arXiv",
-      "year": 2026
-    }
-  ],
-  "today_new_global": 2,
-  "today_new_total": 2,
+  "recent_papers": [],
+  "today_new_global": 0,
+  "today_new_total": 0,
   "topics": [
     {
       "id": "uav-ris",
@@ -91,7 +35,7 @@
     {
       "id": "vln",
       "name": "Vision-Language Navigation",
-      "today_count": 1,
+      "today_count": 0,
       "total_papers": 55
     }
   ]
