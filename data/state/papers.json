@@ -2452,6 +2452,62 @@
     "venue": "Sensors",
     "year": 2026
   },
+  "doi:10.3390/s26247835": {
+    "abstract": "Adapting general-purpose multimodal large language models to continuous Vision-Language Navigation (VLN) requires addressing cross-modal alignment, compact temporal representation, and structured action grounding. This paper presents PGN (Pangu Navigator), a two-stage adaptation of OpenPangu-7B for offline VLN next-action prediction on Huawei Ascend 910B NPUs. Stage 1 aligns a frozen EVA-ViT-G/14 encoder with frozen OpenPangu-7B via a trainable Q-Former and two-layer MLP projector on image captions. Stage 2 adapts the model to expert trajectories using consecutive five-observation windows interleaved with historical actions, rolling and action-aware sampling, and reasoning-then-action targets, updating only the visual connector, resized embeddings, and attention Low-Rank Adaptation (LoRA) modules. Under teacher-forced, open-loop evaluation on 500 held-out trajectories (40,000 logged; 39,995 unique steps), PGN V8 and V9 achieve 100.00% Non-empty Rate and 62.13% and 62.29% Normalized Action Match under the original 20-token-truncated parser. Deterministic semantic recovery yields 70.74% accuracy (39.07% Macro-F1) for V8 and 70.31% (38.08% Macro-F1) for V9. On matched unique steps, PGN V8 outperforms Always-Forward (+18.72 pp Macro-F1, 95% route-cluster CI [+17.59,+19.82] pp) and HistAction-Only (MLP) (step-level accuracy McNemar p = 0.004; Macro-F1 +4.14 pp, 95% route-cluster CI [+3.41,+4.87] pp, route bootstrap p < 0.001), and achieves a +23.3 pp sustained-turn advantage over HistAction-Only (MLP) (60.3% vs. 37.0%). Diagnostics identify rare stop prediction (1.25% of steps; 0.00% recall) as the main bottleneck for future closed-loop deployment.",
+    "arxiv_id": null,
+    "authors": [
+      "Li Xian",
+      "Mingxi Li",
+      "Yizheng Wang",
+      "Yiming Shen",
+      "Qi Chen",
+      "Zhuoling Xiao"
+    ],
+    "canonical_id": "doi:10.3390/s26247835",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.3390/s26247835",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2607.17806",
+      "doi": "https://doi.org/10.3390/s26247835",
+      "openalex": "https://openalex.org/W7169863823"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "pgn two stage adaptation of openpangu 7b for offline next action prediction in vision language navigation on ascend npus",
+    "openalex_id": "https://openalex.org/W7169863823",
+    "pdf_url": null,
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-11",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vision language navigation",
+      "topic:vln:query:embodied navigation language grounding"
+    ],
+    "title": "PGN: Two-Stage Adaptation of OpenPangu-7B for Offline Next-Action Prediction in Vision-Language Navigation on Ascend NPUs",
+    "title_hash": "befa8d40186e45d52c4856d88dc1fd9e77fb5481",
+    "url": "https://doi.org/10.3390/s26247835",
+    "venue": "Sensors",
+    "year": 2026
+  },
   "doi:10.48550/arxiv.2604.12486": {
     "abstract": "Long-horizon collaborative vision-language navigation (VLN) is critical for multi-robot systems to accomplish complex tasks beyond the capability of a single agent. CoNavBench takes a first step by introducing the first collaborative long-horizon VLN benchmark with relay-style multi-robot tasks, a collaboration taxonomy, along with graph-grounded generation and evaluation to model handoffs and rendezvous in shared environments. However, existing benchmarks and evaluations often do not enforce strictly synchronized dual-robot rollout on a shared world timeline, and they typically rely on static coordination policies that cannot adapt when new cross-agent evidence emerges. We present Dialog enhanced Long-Horizon Collaborative Vision-Language Navigation (DeCoNav), a decentralized framework that couples event-triggered dialogue with dynamic task allocation and replanning for real-time, adaptive coordination. In DeCoNav, robots exchange compact semantic states via dialogue without a central controller. When informative events such as new evidence, uncertainty, or conflicts arise, dialogue is triggered to dynamically reassign subgoals and replan under synchronized execution. Implemented in DeCoNavBench with 1,213 tasks across 176 HM3D scenes, DeCoNav improves the both-success rate (BSR) by 69.2%, demonstrating the effectiveness of dialogue-driven, dynamically reallocated planning for multi-robot collaboration.",
     "arxiv_id": "2604.12486",

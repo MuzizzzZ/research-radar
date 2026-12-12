@@ -17,6 +17,34 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Adapting general-purpose multimodal large language models to continuous Vision-Language Navigation (VLN) requires addressing cross-modal alignment, compact temporal representation, and structured action grounding. This paper presents PGN (Pangu Navigator), a two-stage adaptation of OpenPangu-7B for offline VLN next-action prediction on Huawei Ascend 910B NPUs. Stage 1 aligns a frozen EVA-ViT-G/14 encoder with frozen OpenPangu-7B via a trainable Q-Former and two-layer MLP projector on image captions. Stage 2 adapts the model to expert trajectories using consecutive five-observation windows interleaved with historical actions, rolling and action-aware sampling, and reasoning-then-action targets, updating only the visual connector, resized embeddings, and attention Low-Rank Adaptation (LoRA) modules. Under teacher-forced, open-loop evaluation on 500 held-out trajectories (40,000 logged; 39,995 unique steps), PGN V8 and V9 achieve 100.00% Non-empty Rate and 62.13% and 62.29% Normalized Action Match under the original 20-token-truncated parser. Deterministic semantic recovery yields 70.74% accuracy (39.07% Macro-F1) for V8 and 70.31% (38.08% Macro-F1) for V9. On matched unique steps, PGN V8 outperforms Always-Forward (+18.72 pp Macro-F1, 95% route-cluster CI [+17.59,+19.82] pp) and HistAction-Only (MLP) (step-level accuracy McNemar p = 0.004; Macro-F1 +4.14 pp, 95% route-cluster CI [+3.41,+4.87] pp, route bootstrap p < 0.001), and achieves a +23.3 pp sustained-turn advantage over HistAction-Only (MLP) (60.3% vs. 37.0%). Diagnostics identify rare stop prediction (1.25% of steps; 0.00% recall) as the main bottleneck for future closed-loop deployment.",
+          "arxiv_id": null,
+          "authors": [
+            "Li Xian",
+            "Mingxi Li",
+            "Yizheng Wang",
+            "Yiming Shen",
+            "Qi Chen"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://doi.org/10.3390/s26247835",
+          "canonical_id": "doi:10.3390/s26247835",
+          "doi": "10.3390/s26247835",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7169863823",
+          "publication_date": "2026-12-11",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "PGN: Two-Stage Adaptation of OpenPangu-7B for Offline Next-Action Prediction in Vision-Language Navigation on Ascend NPUs",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "Sensors",
+          "year": 2026
+        },
+        {
           "abstract": "Aerial vision-language navigation opens new opportunities for greater UAV autonomy. However, existing methods focus largely on short-horizon instructions in open spaces and perform poorly on long-horizon instructions, especially in confined and cluttered environments. We propose AeroWAM, a world action model for aerial navigation that incorporates progress awareness to achieve long-horizon instruction following. First, we develop a compact temporal visual memory and compress historical observations into visual tokens with temporal encodings. Together with the current instruction, these tokens condition a diffusion transformer through cross-attention to generate history-aware actions. Second, we jointly predict a termination signal alongside the flight action and future states, so that termination decisions account for both past progress and anticipated motion outcomes. This progress-aware design substantially improves sub-instruction completion prediction, enabling more reliable long-horizon instruction following. On the IndoorUAV benchmark for 3D UAV navigation, AeroWAM substantially outperforms existing approaches, improving the long-horizon success rate in unseen environments by 26.27 percentage points. To reduce inference cost, we further develop activation-guided pruning and latent-guided distillation, reaching an inference rate of 1.3 Hz on a Jetson Orin NX. Finally, we show that with fully onboard inference, AeroWAM achieves continuous, smooth real-world flight in confined environments while following long-horizon language instructions.",
           "arxiv_id": "2612.12981",
           "authors": [
@@ -1548,8 +1576,8 @@
         "embodied navigation language grounding",
         "vln instruction following"
       ],
-      "today_count": 0,
-      "total_papers": 55
+      "today_count": 1,
+      "total_papers": 56
     }
   ]
 }
