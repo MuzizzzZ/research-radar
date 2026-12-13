@@ -958,9 +958,9 @@
     },
     "first_seen_date": "2026-12-12",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-12"
+      "topic:vln:topic": "2026-12-13"
     },
-    "last_seen_date": "2026-12-12",
+    "last_seen_date": "2026-12-13",
     "relation_types": [
       "topic"
     ],
@@ -1758,9 +1758,9 @@
     },
     "first_seen_date": "2026-12-10",
     "last_seen_by_scope": {
-      "baseline:secure-uav-ris:related": "2026-12-12"
+      "baseline:secure-uav-ris:related": "2026-12-13"
     },
-    "last_seen_date": "2026-12-12",
+    "last_seen_date": "2026-12-13",
     "relation_types": [
       "related"
     ],
@@ -1777,9 +1777,9 @@
     },
     "first_seen_date": "2026-12-10",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-12"
+      "topic:vln:topic": "2026-12-13"
     },
-    "last_seen_date": "2026-12-12",
+    "last_seen_date": "2026-12-13",
     "relation_types": [
       "topic"
     ],

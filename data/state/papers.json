@@ -2499,7 +2499,6 @@
       "openalex"
     ],
     "source_tags": [
-      "topic:vln:query:vision language navigation",
       "topic:vln:query:embodied navigation language grounding"
     ],
     "title": "PGN: Two-Stage Adaptation of OpenPangu-7B for Offline Next-Action Prediction in Vision-Language Navigation on Ascend NPUs",
