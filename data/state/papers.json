@@ -806,6 +806,61 @@
     "venue": "arXiv",
     "year": 2026
   },
+  "arxiv:2612.18229": {
+    "abstract": "Online topological Vision-Language Navigation (VLN) enables long-horizon planning through structured spatial memory, yet its training largely relies on step-wise expert-action supervision. While effective for learning navigation decisions, such supervision underutilizes the rich sequential structure embedded in reference trajectories, which provides valuable cues about the relative stages of different locations along a route. To better exploit this information, we propose RPGNav, a reference-route progress-guided framework that enriches online topological planning with node-level route-stage supervision. Specifically, RP-DAgger transfers reference-route ordering into auxiliary labels for nodes discovered during online exploration, complementing conventional expert-action imitation. Building upon this supervision, RP-Planner learns instruction-conditioned representations shared by auxiliary route-stage prediction and gated residual action scoring, enabling the planner to internalize route-ordering cues for more informed waypoint selection without requiring reference trajectories at inference. Extensive experiments on R2R-CE and RxR-CE demonstrate consistent gains in both navigation success and reference-route fidelity, showing that route-stage supervision promotes faithful route following beyond mere goal reaching. Furthermore, real-world deployment on a Unitree G1 humanoid robot validates RPGNav's effectiveness in sequential landmark navigation where the baseline fails.",
+    "arxiv_id": "2612.18229",
+    "authors": [
+      "Jiankun Peng",
+      "Yuechuan Ma",
+      "Minjing Dong",
+      "Jing Han",
+      "Jufeng Yang",
+      "Ming Gao",
+      "Jianyuan Guo"
+    ],
+    "canonical_id": "arxiv:2612.18229",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": null,
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.18229",
+      "openalex": "https://openalex.org/W7251523456"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "rpgnav reference route progress guidance for online topological vision language navigation",
+    "openalex_id": "https://openalex.org/W7251523456",
+    "pdf_url": "https://arxiv.org/pdf/2612.18229",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-11",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
+    "title_hash": "03842e73d781c5a96677777108fa0d6571c39afc",
+    "url": "https://arxiv.org/abs/2612.18229",
+    "venue": "arXiv",
+    "year": 2026
+  },
   "doi:10.1002/adma.202522736": {
     "abstract": "Mechanically reconfigurable metasurfaces have been designed to achieve continuous modulation of electromagnetic responses through the integration of deformable elements with structurally simple architectures. Although current implementations with independently addressable deformable units enable multifunctionality, their constrained phase modulation range imposes fundamental limitations on achieving fully reprogrammable metasurfaces. Here, we report for the first time a 1-bit phase-coding concept of a deformable unit based on the controllable interference of two three-dimensional (3D) bistable antennas, while maintaining superior broadband performance. By employing a hollow hyper-elastic substrate, we create a reliable platform for 3D buckling and shape switching of antennas, where out-of-plane loadings applied to each unit allow programming of the desired phase patterns. A reprogrammable metasurface prototype is meticulously designed and fabricated, demonstrating reliable, repeatable, and arbitrary functionality-switching capabilities. This concept establishes a robust foundation for mechanically reprogrammable metasurfaces and opens broader possibilities for applications in adaptive imaging, mechanical sensing, cloaking, information processing, and beyond.",
     "arxiv_id": null,
@@ -874,7 +929,7 @@
       "Saleh Yousefi"
     ],
     "canonical_id": "doi:10.1109/access.2026.3651489",
-    "citations_count": 1,
+    "citations_count": 3,
     "discovered_date": null,
     "doi": "10.1109/access.2026.3651489",
     "external_ids": {
@@ -886,7 +941,7 @@
     "last_updated": null,
     "normalized_title": "age of information aware data collection for multi irs assisted uav networks a deep reinforcement learning approach",
     "openalex_id": null,
-    "pdf_url": "https://doi.org/10.1109/access.2026.3651489",
+    "pdf_url": "https://ieeexplore.ieee.org/ielx8/6287639/11323511/11332573.pdf?arnumber=11332573",
     "primary_reason": "direct citation to baseline",
     "publication_date": null,
     "reasons": [
@@ -927,7 +982,7 @@
       "H. Al-Hraishawi"
     ],
     "canonical_id": "doi:10.1109/access.2026.3652482",
-    "citations_count": 5,
+    "citations_count": 6,
     "discovered_date": null,
     "doi": "10.1109/access.2026.3652482",
     "external_ids": {
@@ -1147,7 +1202,7 @@
       "Yan Zhang"
     ],
     "canonical_id": "doi:10.1109/jsac.2026.3669466",
-    "citations_count": 3,
+    "citations_count": 4,
     "discovered_date": null,
     "doi": "10.1109/jsac.2026.3669466",
     "external_ids": {
@@ -1248,7 +1303,7 @@
     "authors": [
       "Qian Deng",
       "Guang-Chen Yu",
-      "Xiaopeng Liang",
+      "Xiao-Peng Liang",
       "Zhuang Zhang",
       "F. Shu",
       "Xing-Wang Li",
@@ -1411,7 +1466,7 @@
     "arxiv_id": null,
     "authors": [
       "Wei Zhang",
-      "Xiaopeng Liang",
+      "Xiao-Peng Liang",
       "Qian Deng",
       "F. Shu",
       "Zhi Zhang",
@@ -1419,7 +1474,7 @@
       "Shi-Hao Yan"
     ],
     "canonical_id": "doi:10.1109/tgcn.2025.3585891",
-    "citations_count": 13,
+    "citations_count": 14,
     "discovered_date": null,
     "doi": "10.1109/tgcn.2025.3585891",
     "external_ids": {
@@ -1914,7 +1969,7 @@
     "last_updated": null,
     "normalized_title": "reinforcement learning with conformal symplectic optimization for aerial ris aided secure communication",
     "openalex_id": null,
-    "pdf_url": "https://hal.science/hal-05804354",
+    "pdf_url": "https://hal.science/hal-05804354v1/document",
     "primary_reason": "direct citation to baseline",
     "publication_date": null,
     "reasons": [
@@ -1950,7 +2005,7 @@
     "arxiv_id": null,
     "authors": [
       "Wei Zhang",
-      "Xiaopeng Liang",
+      "Xiao-Peng Liang",
       "Qian Deng",
       "Wei Wu",
       "Peng Xu",
@@ -4701,7 +4756,7 @@
       "Xiaoyan Hu"
     ],
     "canonical_id": "s2:08ba2877828708ace87d13acded59d47864d6659",
-    "citations_count": 29,
+    "citations_count": 30,
     "discovered_date": null,
     "doi": null,
     "external_ids": {

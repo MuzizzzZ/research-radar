@@ -17,6 +17,34 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Online topological Vision-Language Navigation (VLN) enables long-horizon planning through structured spatial memory, yet its training largely relies on step-wise expert-action supervision. While effective for learning navigation decisions, such supervision underutilizes the rich sequential structure embedded in reference trajectories, which provides valuable cues about the relative stages of different locations along a route. To better exploit this information, we propose RPGNav, a reference-route progress-guided framework that enriches online topological planning with node-level route-stage supervision. Specifically, RP-DAgger transfers reference-route ordering into auxiliary labels for nodes discovered during online exploration, complementing conventional expert-action imitation. Building upon this supervision, RP-Planner learns instruction-conditioned representations shared by auxiliary route-stage prediction and gated residual action scoring, enabling the planner to internalize route-ordering cues for more informed waypoint selection without requiring reference trajectories at inference. Extensive experiments on R2R-CE and RxR-CE demonstrate consistent gains in both navigation success and reference-route fidelity, showing that route-stage supervision promotes faithful route following beyond mere goal reaching. Furthermore, real-world deployment on a Unitree G1 humanoid robot validates RPGNav's effectiveness in sequential landmark navigation where the baseline fails.",
+          "arxiv_id": "2612.18229",
+          "authors": [
+            "Jiankun Peng",
+            "Yuechuan Ma",
+            "Minjing Dong",
+            "Jing Han",
+            "Jufeng Yang"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.18229",
+          "canonical_id": "arxiv:2612.18229",
+          "doi": null,
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7251523456",
+          "publication_date": "2026-12-11",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "RPGNav: Reference-Route Progress Guidance for Online Topological Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
           "abstract": "Adapting general-purpose multimodal large language models to continuous Vision-Language Navigation (VLN) requires addressing cross-modal alignment, compact temporal representation, and structured action grounding. This paper presents PGN (Pangu Navigator), a two-stage adaptation of OpenPangu-7B for offline VLN next-action prediction on Huawei Ascend 910B NPUs. Stage 1 aligns a frozen EVA-ViT-G/14 encoder with frozen OpenPangu-7B via a trainable Q-Former and two-layer MLP projector on image captions. Stage 2 adapts the model to expert trajectories using consecutive five-observation windows interleaved with historical actions, rolling and action-aware sampling, and reasoning-then-action targets, updating only the visual connector, resized embeddings, and attention Low-Rank Adaptation (LoRA) modules. Under teacher-forced, open-loop evaluation on 500 held-out trajectories (40,000 logged; 39,995 unique steps), PGN V8 and V9 achieve 100.00% Non-empty Rate and 62.13% and 62.29% Normalized Action Match under the original 20-token-truncated parser. Deterministic semantic recovery yields 70.74% accuracy (39.07% Macro-F1) for V8 and 70.31% (38.08% Macro-F1) for V9. On matched unique steps, PGN V8 outperforms Always-Forward (+18.72 pp Macro-F1, 95% route-cluster CI [+17.59,+19.82] pp) and HistAction-Only (MLP) (step-level accuracy McNemar p = 0.004; Macro-F1 +4.14 pp, 95% route-cluster CI [+3.41,+4.87] pp, route bootstrap p < 0.001), and achieves a +23.3 pp sustained-turn advantage over HistAction-Only (MLP) (60.3% vs. 37.0%). Diagnostics identify rare stop prediction (1.25% of steps; 0.00% recall) as the main bottleneck for future closed-loop deployment.",
           "arxiv_id": null,
           "authors": [
@@ -1576,8 +1604,8 @@
         "embodied navigation language grounding",
         "vln instruction following"
       ],
-      "today_count": 0,
-      "total_papers": 56
+      "today_count": 1,
+      "total_papers": 57
     }
   ]
 }
