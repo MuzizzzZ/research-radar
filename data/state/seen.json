@@ -1832,6 +1832,48 @@
       "vln"
     ]
   },
+  "doi:10.48550/arxiv.2612.22279": {
+    "baseline_ids": [],
+    "canonical_id": "doi:10.48550/arxiv.2612.22279",
+    "first_seen_by_scope": {
+      "topic:vln:topic": "2026-12-16"
+    },
+    "first_seen_date": "2026-12-16",
+    "last_seen_by_scope": {
+      "topic:vln:topic": "2026-12-16"
+    },
+    "last_seen_date": "2026-12-16",
+    "relation_types": [
+      "topic"
+    ],
+    "scope_keys": [
+      "topic:vln:topic"
+    ],
+    "topic_ids": [
+      "vln"
+    ]
+  },
+  "doi:10.48550/arxiv.2612.22486": {
+    "baseline_ids": [],
+    "canonical_id": "doi:10.48550/arxiv.2612.22486",
+    "first_seen_by_scope": {
+      "topic:vln:topic": "2026-12-16"
+    },
+    "first_seen_date": "2026-12-16",
+    "last_seen_by_scope": {
+      "topic:vln:topic": "2026-12-16"
+    },
+    "last_seen_date": "2026-12-16",
+    "relation_types": [
+      "topic"
+    ],
+    "scope_keys": [
+      "topic:vln:topic"
+    ],
+    "topic_ids": [
+      "vln"
+    ]
+  },
   "s2:08ba2877828708ace87d13acded59d47864d6659": {
     "baseline_ids": [
       "secure-uav-ris"
