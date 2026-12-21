@@ -4920,6 +4920,62 @@
     "venue": "arXiv",
     "year": 2026
   },
+  "doi:10.48550/arxiv.2612.28974": {
+    "abstract": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, a feature generator aligned with human features, and pseudo-instruction navigation. Clients upload only the shared modules designated at each stage; inference uses the human-instruction path. On the Room-to-Room (R2R) validation split (1,021 held-out instructions from 56 previously seen environments), the mixed federation reaches a 64.45% success rate (SR) and a 61.69% success weighted by path length (SPL). At the end of the matched training runs, cross-width sharing outperforms within-width sharing by 3.134 percentage points in pooled SR and 3.225 points in pooled SPL. Both evaluated subsets have positive point differences on all five navigation metrics, although exploratory scene-resampling intervals for the compact-model subset include zero. Across 2,349 human instructions in 11 previously unseen environments, the mixed federation also achieved higher SR and SPL than both FedVLN baselines, before and after pre-exploration on local routes.",
+    "arxiv_id": "2612.28974",
+    "authors": [
+      "Tengteng Zhu",
+      "Can Liu",
+      "Feng Liang",
+      "Wen Xiaolin",
+      "Kai Yin",
+      "Hao Wang",
+      "Yong Wang"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.28974",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.28974",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.28974",
+      "doi": "https://doi.org/10.48550/arxiv.2612.28974",
+      "openalex": "https://openalex.org/W7252902541"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "fedhvln bridging heterogeneous models for federated vision language navigation",
+    "openalex_id": "https://openalex.org/W7252902541",
+    "pdf_url": "https://arxiv.org/pdf/2612.28974",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-17",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
+    "title_hash": "d8d6d761d225963d6f63eec2a08383b951cdf5c9",
+    "url": "https://arxiv.org/abs/2612.28974",
+    "venue": "arXiv",
+    "year": 2026
+  },
   "s2:08ba2877828708ace87d13acded59d47864d6659": {
     "abstract": null,
     "arxiv_id": null,
