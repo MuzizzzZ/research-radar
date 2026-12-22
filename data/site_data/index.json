@@ -15,45 +15,16 @@
       "topic_id": "vln"
     }
   ],
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-22",
   "issues": [
     "Semantic Scholar citation fetch failed for baseline secure-uav-ris: Semantic Scholar API rate limit exceeded.",
-    "Semantic Scholar citation fetch failed for baseline room-to-room: 404 Client Error: Not Found for url: https://api.semanticscholar.org/graph/v1/paper/DOI:10.1109%2Fcvpr.2018.00387/citations?fields=citingPaper.paperId%2CcitingPaper.title%2CcitingPaper.abstract%2CcitingPaper.authors%2CcitingPaper.venue%2CcitingPaper.year%2CcitingPaper.publicationDate%2CcitingPaper.externalIds%2CcitingPaper.url%2CcitingPaper.openAccessPdf%2CcitingPaper.citationCount%2CcitingPaper.referenceCount&limit=40&offset=0"
+    "Semantic Scholar citation fetch failed for baseline room-to-room: Semantic Scholar API rate limit exceeded."
   ],
-  "latest_report_date": "2026-12-21",
+  "latest_report_date": "2026-12-22",
   "project_name": "research-radar",
-  "recent_papers": [
-    {
-      "abstract": "Federated vision-language navigation (VLN) trains agents from private environments, but averaging native models requires matching parameter shapes. We introduce FedHVLN, which shares compatible language-side modules while retaining each client's navigator. Four stages train a human-instruction encoder and transformation, a federated Speaker that turns local route context into pseudo-instructions, a feature generator aligned with human features, and pseudo-instruction navigation. Clients upload only the shared modules designated at each stage; inference uses the human-instruction path. On the Room-to-Room (R2R) validation split (1,021 held-out instructions from 56 previously seen environments), the mixed federation reaches a 64.45% success rate (SR) and a 61.69% success weighted by path length (SPL). At the end of the matched training runs, cross-width sharing outperforms within-width sharing by 3.134 percentage points in pooled SR and 3.225 points in pooled SPL. Both evaluated subsets have positive point differences on all five navigation metrics, although exploratory scene-resampling intervals for the compact-model subset include zero. Across 2,349 human instructions in 11 previously unseen environments, the mixed federation also achieved higher SR and SPL than both FedVLN baselines, before and after pre-exploration on local routes.",
-      "arxiv_id": "2612.28974",
-      "authors": [
-        "Tengteng Zhu",
-        "Can Liu",
-        "Feng Liang",
-        "Wen Xiaolin",
-        "Kai Yin"
-      ],
-      "baseline_ids": [],
-      "best_url": "https://arxiv.org/abs/2612.28974",
-      "canonical_id": "doi:10.48550/arxiv.2612.28974",
-      "doi": "10.48550/arxiv.2612.28974",
-      "label": "candidate",
-      "openalex_id": "https://openalex.org/W7252902541",
-      "publication_date": "2026-12-17",
-      "reason": "title hit x1, abstract hit x1",
-      "relation_type": null,
-      "score": 4.5,
-      "semanticscholar_id": null,
-      "title": "FedHVLN: Bridging Heterogeneous Models for Federated Vision-Language Navigation",
-      "topic_ids": [
-        "vln"
-      ],
-      "venue": "arXiv",
-      "year": 2026
-    }
-  ],
-  "today_new_global": 1,
-  "today_new_total": 1,
+  "recent_papers": [],
+  "today_new_global": 0,
+  "today_new_total": 0,
   "topics": [
     {
       "id": "uav-ris",
@@ -64,7 +35,7 @@
     {
       "id": "vln",
       "name": "Vision-Language Navigation",
-      "today_count": 1,
+      "today_count": 0,
       "total_papers": 61
     }
   ]
