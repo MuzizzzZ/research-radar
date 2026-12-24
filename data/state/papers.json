@@ -861,6 +861,58 @@
     "venue": "arXiv",
     "year": 2026
   },
+  "arxiv:2612.35640": {
+    "abstract": "Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay that pre-records VLM sequences, eliminating inference overhead for single-GPU training. The reward combines intent-following, intent-miss penalty, collision penalty, and proximity shaping. On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution. Ablation study confirms both collision penalty and proximity shaping reward terms are essential. Removing collision penalty increases collisions 96-fold while removing proximity shaping produces over-conservative behavior refusing 71% of forward commands. Our modular design provides per-step reactive safety for any discrete VLN planner.",
+    "arxiv_id": "2612.35640",
+    "authors": [
+      "Lakmina Gamage",
+      "Vishwani Geeganage",
+      "B. H. Sudantha",
+      "Chinthaka Premachandra"
+    ],
+    "canonical_id": "arxiv:2612.35640",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": null,
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.35640",
+      "openalex": "https://openalex.org/W7254015494"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "reactive control for discrete action vision language navigation bridging cot vln planners and safe execution",
+    "openalex_id": "https://openalex.org/W7254015494",
+    "pdf_url": "https://arxiv.org/pdf/2612.35640",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-21",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+    "title_hash": "ba6fcd32edb8ddfd463b34f1a5272ec1edc72db8",
+    "url": "https://arxiv.org/abs/2612.35640",
+    "venue": "arXiv",
+    "year": 2026
+  },
   "doi:10.1002/adma.202522736": {
     "abstract": "Mechanically reconfigurable metasurfaces have been designed to achieve continuous modulation of electromagnetic responses through the integration of deformable elements with structurally simple architectures. Although current implementations with independently addressable deformable units enable multifunctionality, their constrained phase modulation range imposes fundamental limitations on achieving fully reprogrammable metasurfaces. Here, we report for the first time a 1-bit phase-coding concept of a deformable unit based on the controllable interference of two three-dimensional (3D) bistable antennas, while maintaining superior broadband performance. By employing a hollow hyper-elastic substrate, we create a reliable platform for 3D buckling and shape switching of antennas, where out-of-plane loadings applied to each unit allow programming of the desired phase patterns. A reprogrammable metasurface prototype is meticulously designed and fabricated, demonstrating reliable, repeatable, and arbitrary functionality-switching capabilities. This concept establishes a robust foundation for mechanically reprogrammable metasurfaces and opens broader possibilities for applications in adaptive imaging, mechanical sensing, cloaking, information processing, and beyond.",
     "arxiv_id": null,

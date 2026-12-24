@@ -335,6 +335,27 @@
       "vln"
     ]
   },
+  "arxiv:2612.35640": {
+    "baseline_ids": [],
+    "canonical_id": "arxiv:2612.35640",
+    "first_seen_by_scope": {
+      "topic:vln:topic": "2026-12-24"
+    },
+    "first_seen_date": "2026-12-24",
+    "last_seen_by_scope": {
+      "topic:vln:topic": "2026-12-24"
+    },
+    "last_seen_date": "2026-12-24",
+    "relation_types": [
+      "topic"
+    ],
+    "scope_keys": [
+      "topic:vln:topic"
+    ],
+    "topic_ids": [
+      "vln"
+    ]
+  },
   "doi:10.1002/adma.202522736": {
     "baseline_ids": [
       "secure-uav-ris"
