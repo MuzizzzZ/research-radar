@@ -15,44 +15,21 @@
       "topic_id": "vln"
     }
   ],
-  "generated_at": "2026-12-24",
+  "generated_at": "2026-12-25",
   "issues": [
+    "OpenAlex topic fetch failed for uav-ris / 'uav reconfigurable intelligent surface': HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=uav+reconfigurable+intelligent+surface&sort=publication_date%3Adesc&page=1&per-page=13&filter=from_publication_date%3A2026-12-19%2Cto_publication_date%3A2026-12-25 (Caused by ResponseError('too many 429 error responses'))",
+    "OpenAlex topic fetch failed for uav-ris / 'drone ris wireless communication': HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=drone+ris+wireless+communication&sort=publication_date%3Adesc&page=1&per-page=13&filter=from_publication_date%3A2026-12-19%2Cto_publication_date%3A2026-12-25 (Caused by ResponseError('too many 429 error responses'))",
+    "OpenAlex topic fetch failed for uav-ris / 'aerial intelligent reflecting surface': HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=aerial+intelligent+reflecting+surface&sort=publication_date%3Adesc&page=1&per-page=13&filter=from_publication_date%3A2026-12-19%2Cto_publication_date%3A2026-12-25 (Caused by ResponseError('too many 429 error responses'))",
+    "OpenAlex topic fetch failed for vln / 'vision language navigation': HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=vision+language+navigation&sort=publication_date%3Adesc&page=1&per-page=13&filter=from_publication_date%3A2026-12-19%2Cto_publication_date%3A2026-12-25 (Caused by ResponseError('too many 429 error responses'))",
+    "OpenAlex topic fetch failed for vln / 'vln instruction following': HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?search=vln+instruction+following&sort=publication_date%3Adesc&page=1&per-page=13&filter=from_publication_date%3A2026-12-19%2Cto_publication_date%3A2026-12-25 (Caused by ResponseError('too many 429 error responses'))",
     "Semantic Scholar citation fetch failed for baseline secure-uav-ris: Semantic Scholar API rate limit exceeded.",
     "Semantic Scholar citation fetch failed for baseline room-to-room: Semantic Scholar API rate limit exceeded."
   ],
-  "latest_report_date": "2026-12-24",
+  "latest_report_date": "2026-12-25",
   "project_name": "research-radar",
-  "recent_papers": [
-    {
-      "abstract": "Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay that pre-records VLM sequences, eliminating inference overhead for single-GPU training. The reward combines intent-following, intent-miss penalty, collision penalty, and proximity shaping. On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution. Ablation study confirms both collision penalty and proximity shaping reward terms are essential. Removing collision penalty increases collisions 96-fold while removing proximity shaping produces over-conservative behavior refusing 71% of forward commands. Our modular design provides per-step reactive safety for any discrete VLN planner.",
-      "arxiv_id": "2612.35640",
-      "authors": [
-        "Lakmina Gamage",
-        "Vishwani Geeganage",
-        "B. H. Sudantha",
-        "Chinthaka Premachandra"
-      ],
-      "baseline_ids": [],
-      "best_url": "https://arxiv.org/abs/2612.35640",
-      "canonical_id": "arxiv:2612.35640",
-      "doi": null,
-      "label": "candidate",
-      "openalex_id": "https://openalex.org/W7254015494",
-      "publication_date": "2026-12-21",
-      "reason": "title hit x1, abstract hit x1",
-      "relation_type": null,
-      "score": 4.5,
-      "semanticscholar_id": null,
-      "title": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
-      "topic_ids": [
-        "vln"
-      ],
-      "venue": "arXiv",
-      "year": 2026
-    }
-  ],
-  "today_new_global": 1,
-  "today_new_total": 1,
+  "recent_papers": [],
+  "today_new_global": 0,
+  "today_new_total": 0,
   "topics": [
     {
       "id": "uav-ris",
@@ -63,7 +40,7 @@
     {
       "id": "vln",
       "name": "Vision-Language Navigation",
-      "today_count": 1,
+      "today_count": 0,
       "total_papers": 62
     }
   ]
