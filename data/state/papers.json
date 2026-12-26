@@ -5028,6 +5028,111 @@
     "venue": "arXiv",
     "year": 2026
   },
+  "doi:10.48550/arxiv.2612.38133": {
+    "abstract": "A streaming vision-language navigation policy can meet its average decision budget yet stall whenever it reconstructs bounded context. ResetGuard's Exact lifecycle reuses visual features by observation identity without retraining. Its Early lifecycle prepares the deterministic reset prefix in isolated future key-value state. Preparation resumes between transformer blocks on the live worker, and only a complete plan matching the reset request activates. Across two official StreamVLN checkpoints and 32- and 64-step resets, both match the actions and generated tokens of full recomputation on common inputs. On a Jetson AGX Orin, the benchmark checkpoint's 32-step reset round trip falls from 2.1 s to 0.51 s. The eight-decision cycle shortens by 21.1% at the deployment ROS boundary and 28.7% at the benchmark request boundary. At an 800 ms decision period, the primary 88-episode closed-loop study records a rise in design-weighted success from 11.31% to 17.46%, with late responses falling from 55.4% to 4.1%. Within each of the three controller settings, Early records the highest or tied-highest success count and the lowest late-response rate. ResetGuard recovers decision time by coordinating predictable reconstruction with live service.",
+    "arxiv_id": "2612.38133",
+    "authors": [
+      "Seungtae Hong",
+      "Seongjin Yun",
+      "Jeong-Si Kim"
+    ],
+    "canonical_id": "doi:10.48550/arxiv.2612.38133",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.48550/arxiv.2612.38133",
+    "external_ids": {
+      "arxiv": "https://arxiv.org/abs/2612.38133",
+      "doi": "https://doi.org/10.48550/arxiv.2612.38133",
+      "openalex": "https://openalex.org/W7254218845"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "resetguard preparing context resets ahead of demand in on device streaming vision language navigation",
+    "openalex_id": "https://openalex.org/W7254218845",
+    "pdf_url": "https://arxiv.org/pdf/2612.38133",
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-23",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vln instruction following"
+    ],
+    "title": "ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation",
+    "title_hash": "6a3ea77080e6a9c67d39dc8c474fdc1e770eb8f1",
+    "url": "https://arxiv.org/abs/2612.38133",
+    "venue": "arXiv",
+    "year": 2026
+  },
+  "doi:10.83249/aabm-x562": {
+    "abstract": "Zero-shot aerial vision-language navigation (AVLN) enables unmanned aerial vehicles (UAVs) to follow natural-language instructions without task-specific training, but remains challenged by costly semantic reasoning, unstable target identity across viewpoints, and the gap between semantic grounding and executable terminal goals. We propose GoalFly, a zero-shot AVLN framework integrating adaptive reasoning, cross-view target memory, and view-aware goal planning. GoalFly parses instructions into reusable route stages and adaptively switches from fast grounding to local observation and global reasoning according to accumulated target evidence. Appearance cues and LiDAR-supported 3D consistency maintain physical target identity across viewpoints and recover temporarily lost targets. Confirmed targets are converted into candidate Goal Poses, whose predicted terminal views determine the final UAV position and yaw before collision-aware local planning. Experiments on AerialVLN and AerialVLN-S show that GoalFly achieves the highest reported success rates across both val seen and val unseen among the compared zero-shot methods, while retaining strong performance under stricter terminal-distance thresholds and achieving low collision rates. Real-world indoor and outdoor flights further demonstrate practical deployability.",
+    "arxiv_id": null,
+    "authors": [
+      "Xiang Li",
+      "Zhiwei Zhang",
+      "Xin Gao",
+      "Yisha Liu",
+      "Yan Zhuang"
+    ],
+    "canonical_id": "doi:10.83249/aabm-x562",
+    "citations_count": null,
+    "discovered_date": null,
+    "doi": "10.83249/aabm-x562",
+    "external_ids": {
+      "doi": "https://doi.org/10.83249/aabm-x562",
+      "openalex": "https://openalex.org/W7254248241"
+    },
+    "label": "candidate",
+    "last_updated": null,
+    "normalized_title": "goalfly adaptive reasoning and view aware goal planning for zero shot aerial vision language navigation",
+    "openalex_id": "https://openalex.org/W7254248241",
+    "pdf_url": null,
+    "primary_reason": "title hit x1, abstract hit x1",
+    "publication_date": "2026-12-24",
+    "reasons": [
+      "title hit x1, abstract hit x1"
+    ],
+    "references_count": null,
+    "scopes": [
+      {
+        "label": "candidate",
+        "reason": "title hit x1, abstract hit x1",
+        "relation_type": "topic",
+        "scope_id": "vln",
+        "scope_type": "topic",
+        "score": 4.5
+      }
+    ],
+    "score": 4.5,
+    "semanticscholar_id": null,
+    "source_names": [
+      "openalex"
+    ],
+    "source_tags": [
+      "topic:vln:query:vision language navigation"
+    ],
+    "title": "GoalFly: Adaptive Reasoning and View-Aware Goal Planning for Zero-Shot Aerial Vision-Language Navigation",
+    "title_hash": "2706ede11844bb8ad3c1ff4b689ecd4a280f77b2",
+    "url": "https://doi.org/10.83249/aabm-x562",
+    "venue": "alphaXiv",
+    "year": 2026
+  },
   "s2:08ba2877828708ace87d13acded59d47864d6659": {
     "abstract": null,
     "arxiv_id": null,

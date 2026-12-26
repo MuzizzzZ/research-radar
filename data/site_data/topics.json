@@ -17,6 +17,60 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Zero-shot aerial vision-language navigation (AVLN) enables unmanned aerial vehicles (UAVs) to follow natural-language instructions without task-specific training, but remains challenged by costly semantic reasoning, unstable target identity across viewpoints, and the gap between semantic grounding and executable terminal goals. We propose GoalFly, a zero-shot AVLN framework integrating adaptive reasoning, cross-view target memory, and view-aware goal planning. GoalFly parses instructions into reusable route stages and adaptively switches from fast grounding to local observation and global reasoning according to accumulated target evidence. Appearance cues and LiDAR-supported 3D consistency maintain physical target identity across viewpoints and recover temporarily lost targets. Confirmed targets are converted into candidate Goal Poses, whose predicted terminal views determine the final UAV position and yaw before collision-aware local planning. Experiments on AerialVLN and AerialVLN-S show that GoalFly achieves the highest reported success rates across both val seen and val unseen among the compared zero-shot methods, while retaining strong performance under stricter terminal-distance thresholds and achieving low collision rates. Real-world indoor and outdoor flights further demonstrate practical deployability.",
+          "arxiv_id": null,
+          "authors": [
+            "Xiang Li",
+            "Zhiwei Zhang",
+            "Xin Gao",
+            "Yisha Liu",
+            "Yan Zhuang"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://doi.org/10.83249/aabm-x562",
+          "canonical_id": "doi:10.83249/aabm-x562",
+          "doi": "10.83249/aabm-x562",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7254248241",
+          "publication_date": "2026-12-24",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "GoalFly: Adaptive Reasoning and View-Aware Goal Planning for Zero-Shot Aerial Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "alphaXiv",
+          "year": 2026
+        },
+        {
+          "abstract": "A streaming vision-language navigation policy can meet its average decision budget yet stall whenever it reconstructs bounded context. ResetGuard's Exact lifecycle reuses visual features by observation identity without retraining. Its Early lifecycle prepares the deterministic reset prefix in isolated future key-value state. Preparation resumes between transformer blocks on the live worker, and only a complete plan matching the reset request activates. Across two official StreamVLN checkpoints and 32- and 64-step resets, both match the actions and generated tokens of full recomputation on common inputs. On a Jetson AGX Orin, the benchmark checkpoint's 32-step reset round trip falls from 2.1 s to 0.51 s. The eight-decision cycle shortens by 21.1% at the deployment ROS boundary and 28.7% at the benchmark request boundary. At an 800 ms decision period, the primary 88-episode closed-loop study records a rise in design-weighted success from 11.31% to 17.46%, with late responses falling from 55.4% to 4.1%. Within each of the three controller settings, Early records the highest or tied-highest success count and the lowest late-response rate. ResetGuard recovers decision time by coordinating predictable reconstruction with live service.",
+          "arxiv_id": "2612.38133",
+          "authors": [
+            "Seungtae Hong",
+            "Seongjin Yun",
+            "Jeong-Si Kim"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.38133",
+          "canonical_id": "doi:10.48550/arxiv.2612.38133",
+          "doi": "10.48550/arxiv.2612.38133",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7254218845",
+          "publication_date": "2026-12-23",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "ResetGuard: Preparing Context Resets Ahead of Demand in On-Device Streaming Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
           "abstract": "Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay that pre-records VLM sequences, eliminating inference overhead for single-GPU training. The reward combines intent-following, intent-miss penalty, collision penalty, and proximity shaping. On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rate, versus 6% collision-free and 100% stop rate for raw VLM execution. Ablation study confirms both collision penalty and proximity shaping reward terms are essential. Removing collision penalty increases collisions 96-fold while removing proximity shaping produces over-conservative behavior refusing 71% of forward commands. Our modular design provides per-step reactive safety for any discrete VLN planner.",
           "arxiv_id": "2612.35640",
           "authors": [
@@ -1743,8 +1797,8 @@
         "embodied navigation language grounding",
         "vln instruction following"
       ],
-      "today_count": 0,
-      "total_papers": 62
+      "today_count": 2,
+      "total_papers": 64
     }
   ]
 }
