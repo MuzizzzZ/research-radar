@@ -5102,7 +5102,7 @@
     "last_updated": null,
     "normalized_title": "goalfly adaptive reasoning and view aware goal planning for zero shot aerial vision language navigation",
     "openalex_id": "https://openalex.org/W7254248241",
-    "pdf_url": null,
+    "pdf_url": "https://www.alphaxiv.org/abs/2612.goalfly.pdf",
     "primary_reason": "title hit x1, abstract hit x1",
     "publication_date": "2026-12-24",
     "reasons": [
@@ -5125,7 +5125,8 @@
       "openalex"
     ],
     "source_tags": [
-      "topic:vln:query:vision language navigation"
+      "topic:vln:query:embodied navigation language grounding",
+      "topic:vln:query:vln instruction following"
     ],
     "title": "GoalFly: Adaptive Reasoning and View-Aware Goal Planning for Zero-Shot Aerial Vision-Language Navigation",
     "title_hash": "2706ede11844bb8ad3c1ff4b689ecd4a280f77b2",
