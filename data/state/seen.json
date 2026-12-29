@@ -1924,9 +1924,9 @@
     },
     "first_seen_date": "2026-12-26",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-27"
+      "topic:vln:topic": "2026-12-29"
     },
-    "last_seen_date": "2026-12-27",
+    "last_seen_date": "2026-12-29",
     "relation_types": [
       "topic"
     ],
@@ -1945,9 +1945,9 @@
     },
     "first_seen_date": "2026-12-26",
     "last_seen_by_scope": {
-      "topic:vln:topic": "2026-12-27"
+      "topic:vln:topic": "2026-12-29"
     },
-    "last_seen_date": "2026-12-27",
+    "last_seen_date": "2026-12-29",
     "relation_types": [
       "topic"
     ],

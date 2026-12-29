@@ -5125,7 +5125,6 @@
       "openalex"
     ],
     "source_tags": [
-      "topic:vln:query:embodied navigation language grounding",
       "topic:vln:query:vln instruction following"
     ],
     "title": "GoalFly: Adaptive Reasoning and View-Aware Goal Planning for Zero-Shot Aerial Vision-Language Navigation",
