@@ -17,6 +17,34 @@
       "name": "Vision-Language Navigation",
       "papers": [
         {
+          "abstract": "Vision-language navigation (VLN) and embodied navigation benchmarks span specified goals, route instructions, target descriptions, and user intentions. In everyday interaction, users may express an underspecified request that combines intent, multiple entities, and partial spatial cues while providing incomplete navigation information. Fulfilling such requests jointly requires target grounding, spatial reasoning, and route planning from the request and online observations. We formulate this complementary setting as Request Grounding VLN. To bridge this research gap, we introduce RG-VLN, a benchmark with over 6,000 episodes across MP3D and HM3D scenes, with both VLM-generated and human-written requests. RG-VLN associates trajectories with detailed route instructions, route-preserving paraphrases, and underspecified requests containing progressively less route information, thereby enabling controlled analysis of navigation specification. Replacing detailed instructions with underspecified requests reduces the success rates of representative VLN methods by 68.5\\%--74.3\\%, whereas route-preserving paraphrases cause only minor changes. Performance is also consistently lower for requests with lower navigation-detail density, indicating that reduced navigation specification is a major source of difficulty. Building on these findings, we further propose HiNav, a hierarchical framework that connects request reasoning with navigation execution through closed-loop, scene-grounded textual guidance. This interface resolves request ambiguity from observations and enables existing VLN policies to serve as plug-and-play executors. It achieves the highest success rate across all RG-VLN splits, outperforming the strongest baseline by 7.2\\%--21.2\\% relatively.",
+          "arxiv_id": "2612.47997",
+          "authors": [
+            "Jiaru Zhong",
+            "Yuxiang Yang",
+            "Wei Cui",
+            "Junliang Chen",
+            "Jingbo Zhang"
+          ],
+          "baseline_ids": [],
+          "best_url": "https://arxiv.org/abs/2612.47997",
+          "canonical_id": "doi:10.48550/arxiv.2612.47997",
+          "doi": "10.48550/arxiv.2612.47997",
+          "label": "candidate",
+          "openalex_id": "https://openalex.org/W7255280853",
+          "publication_date": "2026-12-30",
+          "reason": "title hit x1, abstract hit x1",
+          "relation_type": "topic",
+          "score": 4.5,
+          "semanticscholar_id": null,
+          "title": "RG-VLN: Benchmarking Underspecified Request Grounding in Vision-Language Navigation",
+          "topic_ids": [
+            "vln"
+          ],
+          "venue": "arXiv",
+          "year": 2026
+        },
+        {
           "abstract": "Zero-shot aerial vision-language navigation (AVLN) enables unmanned aerial vehicles (UAVs) to follow natural-language instructions without task-specific training, but remains challenged by costly semantic reasoning, unstable target identity across viewpoints, and the gap between semantic grounding and executable terminal goals. We propose GoalFly, a zero-shot AVLN framework integrating adaptive reasoning, cross-view target memory, and view-aware goal planning. GoalFly parses instructions into reusable route stages and adaptively switches from fast grounding to local observation and global reasoning according to accumulated target evidence. Appearance cues and LiDAR-supported 3D consistency maintain physical target identity across viewpoints and recover temporarily lost targets. Confirmed targets are converted into candidate Goal Poses, whose predicted terminal views determine the final UAV position and yaw before collision-aware local planning. Experiments on AerialVLN and AerialVLN-S show that GoalFly achieves the highest reported success rates across both val seen and val unseen among the compared zero-shot methods, while retaining strong performance under stricter terminal-distance thresholds and achieving low collision rates. Real-world indoor and outdoor flights further demonstrate practical deployability.",
           "arxiv_id": null,
           "authors": [
@@ -1797,8 +1825,8 @@
         "embodied navigation language grounding",
         "vln instruction following"
       ],
-      "today_count": 0,
-      "total_papers": 64
+      "today_count": 1,
+      "total_papers": 65
     }
   ]
 }

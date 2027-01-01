@@ -1937,6 +1937,27 @@
       "vln"
     ]
   },
+  "doi:10.48550/arxiv.2612.47997": {
+    "baseline_ids": [],
+    "canonical_id": "doi:10.48550/arxiv.2612.47997",
+    "first_seen_by_scope": {
+      "topic:vln:topic": "2027-01-01"
+    },
+    "first_seen_date": "2027-01-01",
+    "last_seen_by_scope": {
+      "topic:vln:topic": "2027-01-01"
+    },
+    "last_seen_date": "2027-01-01",
+    "relation_types": [
+      "topic"
+    ],
+    "scope_keys": [
+      "topic:vln:topic"
+    ],
+    "topic_ids": [
+      "vln"
+    ]
+  },
   "doi:10.83249/aabm-x562": {
     "baseline_ids": [],
     "canonical_id": "doi:10.83249/aabm-x562",
